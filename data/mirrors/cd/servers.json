@@ -138,8 +138,8 @@
                 "rsync://mirror.digitalpacific.com.au/ubuntu/releases/"
             ],
             "hostnames": [
-                "mirror.digitalpacific.com.au",
-                "ubuntu.mirror.digitalpacific.com.au"
+                "ubuntu.mirror.digitalpacific.com.au",
+                "mirror.digitalpacific.com.au"
             ],
             "mirror_speed": "10 Gbps",
             "status": "N/A"
@@ -461,8 +461,8 @@
             ],
             "hostnames": [
                 "ftp.las.ic.unicamp.br",
-                "www.las.ic.unicamp.br",
-                "rsync.las.ic.unicamp.br"
+                "rsync.las.ic.unicamp.br",
+                "www.las.ic.unicamp.br"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -1256,8 +1256,8 @@
             ],
             "hostnames": [
                 "www.nic.funet.fi",
-                "ftp.funet.fi",
-                "rsync.nic.funet.fi"
+                "rsync.nic.funet.fi",
+                "ftp.funet.fi"
             ],
             "mirror_speed": "20 Gbps",
             "status": "N/A"
@@ -2826,8 +2826,8 @@
                 "rsync://rsync.textcord.xyz/ubuntu-releases/"
             ],
             "hostnames": [
-                "rsync.textcord.xyz",
                 "mirror.textcord.xyz",
+                "rsync.textcord.xyz",
                 "ftp.textcord.xyz"
             ],
             "mirror_speed": "2 Gbps",
@@ -4611,8 +4611,8 @@
                 "rsync://ftp.ubuntu-tw.org/ubuntu-releases/"
             ],
             "hostnames": [
-                "ftp.ubuntu-tw.org",
-                "ftp.ubuntu-tw.net"
+                "ftp.ubuntu-tw.net",
+                "ftp.ubuntu-tw.org"
             ],
             "mirror_speed": "4 Gbps",
             "status": "N/A"
@@ -4980,8 +4980,8 @@
                 "rsync://rsync.releases.ubuntu.com/ubuntu-releases/"
             ],
             "hostnames": [
-                "rsync.releases.ubuntu.com",
                 "releases.ubuntu.com",
+                "rsync.releases.ubuntu.com",
                 "ftp.releases.ubuntu.com"
             ],
             "mirror_speed": "20 Gbps",
@@ -5112,9 +5112,9 @@
                 "rsync://rsync.mirrorservice.org/releases.ubuntu.com/"
             ],
             "hostnames": [
-                "ftp.mirrorservice.org",
                 "rsync.mirrorservice.org",
-                "www.mirrorservice.org"
+                "www.mirrorservice.org",
+                "ftp.mirrorservice.org"
             ],
             "mirror_speed": "10 Gbps",
             "status": "N/A"
@@ -6413,8 +6413,8 @@
                 "rsync://rsync.gtlib.gatech.edu/ubuntu-releases/"
             ],
             "hostnames": [
-                "rsync.gtlib.gatech.edu",
                 "ftp.gtlib.gatech.edu",
+                "rsync.gtlib.gatech.edu",
                 "www.gtlib.gatech.edu"
             ],
             "mirror_speed": "1 Gbps",
@@ -6588,5 +6588,5 @@
         }
     ],
     "count": 450,
-    "last_updated": "2026-12-16T09:43:56.833823+00:00"
+    "last_updated": "2026-12-16T10:40:20.298255+00:00"
 }
