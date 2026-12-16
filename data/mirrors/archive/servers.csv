@@ -9,7 +9,7 @@ Armenia,22 Gbps,Telecom Armenia OJSC,"https://mirrors.teamcloud.am/mirrors/ubunt
 Armenia,22 Gbps,GNC-ALFA CJSC,http://ubuntu.mirror.gnc.am/ubuntu/,ubuntu.mirror.gnc.am,2 Gbps,Up to date
 Australia,225 Gbps,AARNet Pty Ltd,"https://mirror.aarnet.edu.au/pub/ubuntu/archive/, http://mirror.aarnet.edu.au/pub/ubuntu/archive/, rsync://mirror.aarnet.edu.au/ubuntu/archive/",mirror.aarnet.edu.au,100 Gbps,Up to date
 Australia,225 Gbps,Global Secure Layer,"https://mirror.gsl.icu/ubuntu/, http://mirror.gsl.icu/ubuntu/, rsync://mirror.gsl.icu/ubuntu/",mirror.gsl.icu,50 Gbps,Up to date
-Australia,225 Gbps,Internet Association of Australia Inc.,"https://mirror.internet.asn.au/pub/ubuntu/archive/, http://mirror.internet.asn.au/pub/ubuntu/archive/, rsync://mirror.internet.asn.au/ubuntu-archive/",mirror.internet.asn.au,20 Gbps,Up to date
+Australia,225 Gbps,Internet Association of Australia Inc.,"https://mirror.internet.asn.au/pub/ubuntu/archive/, http://mirror.internet.asn.au/pub/ubuntu/archive/, rsync://mirror.internet.asn.au/ubuntu-archive/",mirror.internet.asn.au,20 Gbps,Last update unknown
 Australia,225 Gbps,Digital Pacific / Hostopia Australia,"https://ubuntu.mirror.digitalpacific.com.au/archive/, http://ubuntu.mirror.digitalpacific.com.au/archive/, rsync://mirror.digitalpacific.com.au/ubuntu/archive/","mirror.digitalpacific.com.au, ubuntu.mirror.digitalpacific.com.au",20 Gbps,Up to date
 Australia,225 Gbps,DataMossa,"https://mirror.datamossa.io/ubuntu/archive/, http://mirror.datamossa.io/ubuntu/archive/, rsync://mirror.datamossa.io/ubuntu/archive/",mirror.datamossa.io,10 Gbps,Up to date
 Australia,225 Gbps,Real World Group,"https://mirror.realcompute.io/ubuntu/, http://mirror.realcompute.io/ubuntu/, rsync://mirror.realcompute.io/ubuntu/",mirror.realcompute.io,10 Gbps,Up to date
@@ -22,10 +22,10 @@ Australia,225 Gbps,SolNode Pty Ltd,http://mirror.solnode.io/ubuntu/releases/,mir
 Austria,64 Gbps,Alwyzon,"https://mirror.alwyzon.net/ubuntu/, http://mirror.alwyzon.net/ubuntu/",mirror.alwyzon.net,20 Gbps,Up to date
 Austria,64 Gbps,Easyname GmbH,"http://mirror.easyname.at/ubuntu-archive/, ftp://mirror.easyname.at/ubuntu-archive/, rsync://mirror.easyname.at/ubuntu-archive/",mirror.easyname.at,20 Gbps,Up to date
 Austria,64 Gbps,ANEXIA Internetdienstleistungs GmbH,"https://ubuntu.anexia.at/ubuntu/, http://ubuntu.anexia.at/ubuntu/, rsync://ubuntu.anexia.at/ubuntu/",ubuntu.anexia.at,10 Gbps,Up to date
-Austria,64 Gbps,Linz Strom Gas Wärme GmbH,"http://ubuntu.lagis.at/ubuntu/, ftp://ubuntu.lagis.at/ubuntu/, rsync://ubuntu.lagis.at/ubuntu/",ubuntu.lagis.at,10 Gbps,Up to date
+Austria,64 Gbps,Linz Strom Gas Wärme GmbH,"http://ubuntu.lagis.at/ubuntu/, ftp://ubuntu.lagis.at/ubuntu/, rsync://ubuntu.lagis.at/ubuntu/",ubuntu.lagis.at,10 Gbps,Last update unknown
 Austria,64 Gbps,Kumi Systems e.U.,"https://mirror.kumi.systems/ubuntu/, http://mirror.kumi.systems/ubuntu/, ftp://mirror.kumi.systems/ubuntu/, rsync://mirror.kumi.systems/ubuntu/",mirror.kumi.systems,4 Gbps,Up to date
 Austria,64 Gbps,University of Klagenfurt,"http://ubuntu.uni-klu.ac.at/ubuntu/, ftp://ubuntu.uni-klu.ac.at/linux/ubuntu/",ubuntu.uni-klu.ac.at,100 Mbps,Up to date
-Azerbaijan,44 Gbps,YER Hosting,"https://mirror.yer.az/ubuntu/archive/, http://mirror.yer.az/ubuntu/archive/, ftp://mirror.yer.az/ubuntu/archive/, rsync://mirror.yer.az/ubuntu/archive/",mirror.yer.az,20 Gbps,Up to date
+Azerbaijan,44 Gbps,YER Hosting,"https://mirror.yer.az/ubuntu/archive/, http://mirror.yer.az/ubuntu/archive/, ftp://mirror.yer.az/ubuntu/archive/, rsync://mirror.yer.az/ubuntu/archive/",mirror.yer.az,20 Gbps,Last update unknown
 Azerbaijan,44 Gbps,Delta Telecom,http://mirror.datacenter.az/ubuntu/,mirror.datacenter.az,10 Gbps,Up to date
 Azerbaijan,44 Gbps,OUR Host,"https://mirror.ourhost.az/ubuntu/, http://mirror.ourhost.az/ubuntu/, rsync://mirror.ourhost.az/ubuntu/",mirror.ourhost.az,10 Gbps,Up to date
 Azerbaijan,44 Gbps,Azertelecom,"http://aze.archive.ubuntu.com/ubuntu/, ftp://aze.archive.ubuntu.com/ubuntu/, rsync://aze.archive.ubuntu.com/ubuntu/",aze.archive.ubuntu.com,4 Gbps,Up to date
@@ -38,7 +38,7 @@ Belarus,5 Gbps,"RUE Beltelecom, MGTS","http://ftp.byfly.by/ubuntu/, ftp://ftp.by
 Belarus,5 Gbps,"Rue Beltelecom, Datacenter","http://mirror.datacenter.by/ubuntu/, ftp://mirror.datacenter.by/ubuntu/",mirror.datacenter.by,2 Gbps,Up to date
 Belarus,5 Gbps,Unet.by,"https://mirror.unet.by/ubuntu/, http://mirror.unet.by/ubuntu/, rsync://mirror.unet.by/ubuntu/",mirror.unet.by,1 Gbps,Up to date
 Belgium,30 Gbps,Belnet,"http://ftp.belnet.be/ubuntu/, ftp://ftp.belnet.be/ubuntu/, rsync://ftp.belnet.be/ubuntu/",ftp.belnet.be,10 Gbps,Up to date
-Belgium,30 Gbps,Unix-Solutions,"https://mirror.unix-solutions.be/ubuntu/, http://mirror.unix-solutions.be/ubuntu/, rsync://mirror.unix-solutions.be/ubuntu/",mirror.unix-solutions.be,10 Gbps,Up to date
+Belgium,30 Gbps,Unix-Solutions,"https://mirror.unix-solutions.be/ubuntu/, http://mirror.unix-solutions.be/ubuntu/, rsync://mirror.unix-solutions.be/ubuntu/",mirror.unix-solutions.be,10 Gbps,Last update unknown
 Belgium,30 Gbps,Behostings,"https://mirrors-ubuntu.behostings.com/ubuntu/, http://mirrors-ubuntu.behostings.com/ubuntu/, rsync://mirrors-ubuntu.behostings.com/ubuntu/",mirrors-ubuntu.behostings.com,10 Gbps,Up to date
 Bosnia and Herzegovina,2 Gbps,Mirror.ba,http://archive.ubuntu.mirror.ba/ubuntu/,archive.ubuntu.mirror.ba,1 Gbps,Up to date
 Bosnia and Herzegovina,2 Gbps,BH Telecom,http://ubuntu-mirror.bhtelecom.ba/ubuntu/,ubuntu-mirror.bhtelecom.ba,1 Gbps,Up to date
@@ -60,7 +60,7 @@ Bulgaria,83 Gbps,Telepoint,"https://mirror.telepoint.bg/ubuntu/, http://mirror.t
 Bulgaria,83 Gbps,Neterra LTD,"https://mirrors.neterra.net/ubuntu/archive/, http://mirrors.neterra.net/ubuntu/archive/, ftp://mirrors.neterra.net/ubuntu/archive/, rsync://mirrors.neterra.net/ubuntu/archive/",mirrors.neterra.net,20 Gbps,Up to date
 Bulgaria,83 Gbps,Netix Ltd.,"https://mirrors.netix.net/ubuntu/archive/, http://mirrors.netix.net/ubuntu/archive/, ftp://mirrors.netix.net/ubuntu/archive/, rsync://mirrors.netix.net/ubuntu/archive/",mirrors.netix.net,20 Gbps,Up to date
 Bulgaria,83 Gbps,IPACCT,"https://ubuntu.ipacct.com/ubuntu/, http://ubuntu.ipacct.com/ubuntu/, ftp://ubuntu.ipacct.com/ubuntu/, rsync://ubuntu.ipacct.com/ubuntu/",ubuntu.ipacct.com,10 Gbps,Up to date
-Bulgaria,83 Gbps,StorPool Storage,"https://mirrors.storpool.com/ubuntu/archive/, http://mirrors.storpool.com/ubuntu/archive/",mirrors.storpool.com,10 Gbps,Up to date
+Bulgaria,83 Gbps,StorPool Storage,"https://mirrors.storpool.com/ubuntu/archive/, http://mirrors.storpool.com/ubuntu/archive/",mirrors.storpool.com,10 Gbps,Last update unknown
 Bulgaria,83 Gbps,Linux-BG.org,"http://ubuntu.linux-bg.org/ubuntu/, ftp://ubuntu.linux-bg.org/ubuntu/, rsync://ubuntu.linux-bg.org/ubuntu/",ubuntu.linux-bg.org,2 Gbps,Up to date
 Bulgaria,83 Gbps,Host.AG,"http://mirror.bg.host.ag/ubuntu/, ftp://mirror.bg.host.ag/ubuntu/, rsync://mirror.bg.host.ag/ubuntu/",mirror.bg.host.ag,1 Gbps,Up to date
 Cambodia,110 Mbps,Sabay,"https://mirror.sabay.com.kh/ubuntu/, http://mirror.sabay.com.kh/ubuntu/",mirror.sabay.com.kh,100 Mbps,Up to date
@@ -71,11 +71,11 @@ Canada,192 Gbps,PlanetHoster,http://ubuntu.linux.n0c.ca/ubuntuarchive/,ubuntu.li
 Canada,192 Gbps,Computer Science Club of the University of Waterloo,"https://mirror.csclub.uwaterloo.ca/ubuntu/, http://mirror.csclub.uwaterloo.ca/ubuntu/, ftp://mirror.csclub.uwaterloo.ca/ubuntu/, rsync://mirror.csclub.uwaterloo.ca/ubuntu/",mirror.csclub.uwaterloo.ca,10 Gbps,Up to date
 Canada,192 Gbps,The University of British Columbia,"https://mirror.it.ubc.ca/ubuntu/, http://mirror.it.ubc.ca/ubuntu/",mirror.it.ubc.ca,10 Gbps,Up to date
 Canada,192 Gbps,Reenigne,"https://mirror.reenigne.net/ubuntu/, http://mirror.reenigne.net/ubuntu/, rsync://mirror.reenigne.net/ubuntu/",mirror.reenigne.net,10 Gbps,Up to date
-Canada,192 Gbps,Manitoba Unix User Group,"https://muug.ca/mirror/ubuntu/, http://muug.ca/mirror/ubuntu/, ftp://ftp.muug.ca/mirror/ubuntu/, rsync://muug.ca/ubuntu/","ftp.muug.ca, muug.ca",10 Gbps,Up to date
+Canada,192 Gbps,Manitoba Unix User Group,"https://muug.ca/mirror/ubuntu/, http://muug.ca/mirror/ubuntu/, ftp://ftp.muug.ca/mirror/ubuntu/, rsync://muug.ca/ubuntu/","muug.ca, ftp.muug.ca",10 Gbps,Up to date
 Canada,192 Gbps,Team Hydra / Hep.gg,"https://mirror.hep.gg/ubuntu/, http://mirror.hep.gg/ubuntu/, rsync://mirror.hep.gg/ubuntu/",mirror.hep.gg,4 Gbps,Up to date
 Canada,192 Gbps,Rafał Rzeczkowski,"http://archive.ubuntu.mirror.rafal.ca/ubuntu/, ftp://archive.ubuntu.mirror.rafal.ca/ubuntu/, rsync://archive.ubuntu.mirror.rafal.ca/ubuntu/",archive.ubuntu.mirror.rafal.ca,1 Gbps,Up to date
 Canada,192 Gbps,Savoir-faire Linux,"https://gpl.savoirfairelinux.net/pub/mirrors/ubuntu/, http://gpl.savoirfairelinux.net/pub/mirrors/ubuntu/",gpl.savoirfairelinux.net,1 Gbps,Up to date
-Canada,192 Gbps,Kamatera Inc.,http://mirror.ca-tr.kamatera.com/ubuntu/,mirror.ca-tr.kamatera.com,1 Gbps,Up to date
+Canada,192 Gbps,Kamatera Inc.,http://mirror.ca-tr.kamatera.com/ubuntu/,mirror.ca-tr.kamatera.com,1 Gbps,Last update unknown
 Canada,192 Gbps,eSecureData,"https://mirror.esecuredata.com/ubuntu-archive/, http://mirror.esecuredata.com/ubuntu-archive/, rsync://mirror.esecuredata.com/ubuntu-archive/",mirror.esecuredata.com,1 Gbps,Up to date
 Canada,192 Gbps,Simon Fraser University - Research Computing Group,http://mirror.rcg.sfu.ca/mirror/ubuntu/,mirror.rcg.sfu.ca,1 Gbps,Up to date
 Canada,192 Gbps,Muzzy,"http://mirrors-ca.muzzy.us/ubuntu/, ftp://mirrors-ca.muzzy.us/ubuntu/, rsync://mirrors-ca.muzzy.us/ubuntu/",mirrors-ca.muzzy.us,1 Gbps,Up to date
@@ -92,7 +92,7 @@ China,118 Gbps,Tsinghua University (ports),"https://mirrors.tuna.tsinghua.edu.cn
 China,118 Gbps,"eScience Center, Nanjing University","https://mirror.nju.edu.cn/ubuntu/, http://mirror.nju.edu.cn/ubuntu/, rsync://mirror.nju.edu.cn/ubuntu/",mirror.nju.edu.cn,10 Gbps,Up to date
 China,118 Gbps,Nanyang Institute of Technology (archive),"https://mirror.nyist.edu.cn/ubuntu/, http://mirror.nyist.edu.cn/ubuntu/, rsync://mirror.nyist.edu.cn/ubuntu/",mirror.nyist.edu.cn,10 Gbps,Up to date
 China,118 Gbps,Nanyang Institute of Technology (ports),"https://mirror.nyist.edu.cn/ubuntu-ports/, http://mirror.nyist.edu.cn/ubuntu-ports/, rsync://mirror.nyist.edu.cn/ubuntu-ports/",mirror.nyist.edu.cn,10 Gbps,Up to date
-China,118 Gbps,USTC Linux User Group,"https://mirrors.ustc.edu.cn/ubuntu/, http://mirrors.ustc.edu.cn/ubuntu/, rsync://rsync.mirrors.ustc.edu.cn/ubuntu/","rsync.mirrors.ustc.edu.cn, mirrors.ustc.edu.cn",10 Gbps,Up to date
+China,118 Gbps,USTC Linux User Group,"https://mirrors.ustc.edu.cn/ubuntu/, http://mirrors.ustc.edu.cn/ubuntu/, rsync://rsync.mirrors.ustc.edu.cn/ubuntu/","mirrors.ustc.edu.cn, rsync.mirrors.ustc.edu.cn",10 Gbps,Up to date
 China,118 Gbps,Alibaba Cloud Computing,http://mirrors.aliyun.com/ubuntu/,mirrors.aliyun.com,2 Gbps,Up to date
 China,118 Gbps,Beijing Foreign Studies University,"https://mirrors.bfsu.edu.cn/ubuntu/, http://mirrors.bfsu.edu.cn/ubuntu/, rsync://mirrors.bfsu.edu.cn/ubuntu/",mirrors.bfsu.edu.cn,2 Gbps,Up to date
 China,118 Gbps,Tencent Cloud,"https://mirrors.cloud.tencent.com/ubuntu/, http://mirrors.cloud.tencent.com/ubuntu/",mirrors.cloud.tencent.com,2 Gbps,Up to date
@@ -106,9 +106,9 @@ China,118 Gbps,Shanghai Jiao Tong University Linux User Group,"https://mirrors.s
 China,118 Gbps,Sohu,"http://mirrors.sohu.com/ubuntu/, ftp://mirrors.sohu.com/ubuntu/, rsync://mirrors.sohu.com/ubuntu/",mirrors.sohu.com,1 Gbps,Up to date
 China,118 Gbps,Xi'an Jiaotong University,"https://mirrors.xjtu.edu.cn/ubuntu/, http://mirrors.xjtu.edu.cn/ubuntu/",mirrors.xjtu.edu.cn,1 Gbps,Up to date
 China,118 Gbps,Zhejiang University,"https://mirrors.zju.edu.cn/ubuntu/, http://mirrors.zju.edu.cn/ubuntu/",mirrors.zju.edu.cn,1 Gbps,Up to date
-China,118 Gbps,Lanzhou University Open Source Society,http://mirror.lzu.edu.cn/ubuntu/,mirror.lzu.edu.cn,100 Mbps,Up to date
+China,118 Gbps,Lanzhou University Open Source Society,http://mirror.lzu.edu.cn/ubuntu/,mirror.lzu.edu.cn,100 Mbps,Last update unknown
 China,118 Gbps,Dongguan University of Technology GNU/Linux Association,http://mirrors.dgut.edu.cn/ubuntu/,mirrors.dgut.edu.cn,100 Mbps,Up to date
-Colombia,1 Gbps,Atlas Internet,"https://mirrors.atlas.net.co/ubuntu/, http://mirrors.atlas.net.co/ubuntu/",mirrors.atlas.net.co,1 Gbps,Up to date
+Colombia,1 Gbps,Atlas Internet,"https://mirrors.atlas.net.co/ubuntu/, http://mirrors.atlas.net.co/ubuntu/",mirrors.atlas.net.co,1 Gbps,Last update unknown
 Costa Rica,100 Mbps,Universidad de Costa Rica,"http://ubuntu.ucr.ac.cr/ubuntu/, ftp://ubuntu.ucr.ac.cr/ubuntu/, rsync://ubuntu.ucr.ac.cr/ubuntu/",ubuntu.ucr.ac.cr,100 Mbps,Up to date
 Croatia,1 Gbps,"Faculty of civil engineering, Zagreb","http://ubuntu.grad.hr/ubuntu/, ftp://ubuntu.grad.hr/ubuntu/, rsync://ubuntu.grad.hr/ubuntu/",ubuntu.grad.hr,1 Gbps,Up to date
 Czech Republic,42 Gbps,"CZ.NIC, z.s.p.o.","https://cz.archive.ubuntu.com/ubuntu/, http://cz.archive.ubuntu.com/ubuntu/, rsync://cz.archive.ubuntu.com/ubuntu/",cz.archive.ubuntu.com,10 Gbps,Up to date
@@ -144,20 +144,20 @@ France,54 Gbps,Mirror.johnnybegood.fr-archive,"https://mirror.johnnybegood.fr/ub
 France,54 Gbps,Ircam,"http://mirrors.ircam.fr/pub/ubuntu/archive/, ftp://mirrors.ircam.fr/pub/ubuntu/archive/, rsync://mirrors.ircam.fr/pub/ubuntu/archive/",mirrors.ircam.fr,1 Gbps,Up to date
 France,54 Gbps,Syxpi's Ubuntu Mirror,"https://ubuntu.syxpi.fr/ubuntu/, http://ubuntu.syxpi.fr/ubuntu/, rsync://ubuntu.syxpi.fr/ubuntu/",ubuntu.syxpi.fr,1 Gbps,Up to date
 France,54 Gbps,Université de Nantes,"http://ubuntu.univ-nantes.fr/ubuntu/, ftp://ubuntu.univ-nantes.fr/ubuntu/, rsync://ubuntu.univ-nantes.fr/ubuntu/",ubuntu.univ-nantes.fr,1 Gbps,Up to date
-France,54 Gbps,LIP6/Sorbonne Université,"https://www-ftp.lip6.fr/pub/linux/distributions/Ubuntu/archive/, http://www-ftp.lip6.fr/pub/linux/distributions/Ubuntu/archive/, ftp://ftp.lip6.fr/pub/linux/distributions/Ubuntu/archive/, rsync://ftp.lip6.fr/Ubuntu/archive/","ftp.lip6.fr, www-ftp.lip6.fr",1 Gbps,Up to date
+France,54 Gbps,LIP6/Sorbonne Université,"https://www-ftp.lip6.fr/pub/linux/distributions/Ubuntu/archive/, http://www-ftp.lip6.fr/pub/linux/distributions/Ubuntu/archive/, ftp://ftp.lip6.fr/pub/linux/distributions/Ubuntu/archive/, rsync://ftp.lip6.fr/Ubuntu/archive/","www-ftp.lip6.fr, ftp.lip6.fr",1 Gbps,Up to date
 France,54 Gbps,Université de Picardie,"https://ftp.u-picardie.fr/mirror/ubuntu/ubuntu/, http://ftp.u-picardie.fr/mirror/ubuntu/ubuntu/",ftp.u-picardie.fr,100 Mbps,Up to date
 France,54 Gbps,CNRS/IPSL,"http://distrib-coffee.ipsl.jussieu.fr/pub/linux/ubuntu/, ftp://distrib-coffee.ipsl.jussieu.fr/pub/linux/ubuntu/, rsync://distrib-coffee.ipsl.jussieu.fr/pub/linux/ubuntu/",distrib-coffee.ipsl.jussieu.fr,45 Mbps,Up to date
 Georgia,11 Gbps,GRENA,"https://ubuntu.grena.ge/ubuntu/, http://ubuntu.grena.ge/ubuntu/",ubuntu.grena.ge,10 Gbps,Up to date
 Georgia,11 Gbps,Ordunet,https://mirror.ordunet.ge/ubuntu/,mirror.ordunet.ge,1 Gbps,Up to date
 Germany,322 Gbps,Uni Stuttgart,"https://ftp.uni-stuttgart.de/ubuntu/, http://ftp.uni-stuttgart.de/ubuntu/, rsync://ftp.uni-stuttgart.de/ubuntu/",ftp.uni-stuttgart.de,100 Gbps,Up to date
 Germany,322 Gbps,RWTH Aachen University,"http://ftp.halifax.rwth-aachen.de/ubuntu/, ftp://ftp.halifax.rwth-aachen.de/ubuntu/, rsync://ftp.halifax.rwth-aachen.de/ubuntu/",ftp.halifax.rwth-aachen.de,20 Gbps,Up to date
-Germany,322 Gbps,dogado GmbH,"https://mirror.dogado.de/ubuntu/, http://mirror.dogado.de/ubuntu/, rsync://mirror.dogado.de/ubuntu/",mirror.dogado.de,20 Gbps,Up to date
+Germany,322 Gbps,dogado GmbH,"https://mirror.dogado.de/ubuntu/, http://mirror.dogado.de/ubuntu/, rsync://mirror.dogado.de/ubuntu/",mirror.dogado.de,20 Gbps,Last update unknown
 Germany,322 Gbps,NetCologne,"https://mirror.netcologne.de/ubuntu/, http://mirror.netcologne.de/ubuntu/, ftp://mirror.netcologne.de/ubuntu/, rsync://mirror.netcologne.de/ubuntu/",mirror.netcologne.de,20 Gbps,Up to date
 Germany,322 Gbps,Vereinigte Stadtwerke Media GmbH,"https://mirror.vsm.sh/ubuntu/, http://mirror.vsm.sh/ubuntu/, ftp://mirror.vsm.sh/ubuntu/, rsync://mirror.vsm.sh/ubuntu/",mirror.vsm.sh,20 Gbps,Up to date
 Germany,322 Gbps,LRZ,"http://ubuntu.mirror.lrz.de/ubuntu/, rsync://ubuntu.mirror.lrz.de/ubuntu/",ubuntu.mirror.lrz.de,20 Gbps,Up to date
 Germany,322 Gbps,Clouvider,"https://de.mirrors.clouvider.net/ubuntu/, http://de.mirrors.clouvider.net/ubuntu/",de.mirrors.clouvider.net,10 Gbps,Up to date
 Germany,322 Gbps,Charite Berlin,"https://debian.charite.de/ubuntu/, http://debian.charite.de/ubuntu/",debian.charite.de,10 Gbps,Up to date
-Germany,322 Gbps,StudNet Bonn,"http://ftp.stw-bonn.de/ubuntu/, ftp://ftp.stw-bonn.de/ubuntu/, rsync://ftp.stw-bonn.de/ubuntu/",ftp.stw-bonn.de,10 Gbps,Up to date
+Germany,322 Gbps,StudNet Bonn,"http://ftp.stw-bonn.de/ubuntu/, ftp://ftp.stw-bonn.de/ubuntu/, rsync://ftp.stw-bonn.de/ubuntu/",ftp.stw-bonn.de,10 Gbps,Last update unknown
 Germany,322 Gbps,creoline GmbH,"https://mirror.creoline.net/ubuntu/, http://mirror.creoline.net/ubuntu/, rsync://mirror.creoline.net/ubuntu/",mirror.creoline.net,10 Gbps,Up to date
 Germany,322 Gbps,LeaseWeb Germany GmbH,"https://mirror.de.leaseweb.net/ubuntu/, http://mirror.de.leaseweb.net/ubuntu/, ftp://mirror.de.leaseweb.net/ubuntu/, rsync://mirror.de.leaseweb.net/ubuntu/",mirror.de.leaseweb.net,10 Gbps,Up to date
 Germany,322 Gbps,IPB Internet Provider in Berlin GmbH,"http://mirror.ipb.de/ubuntu/, rsync://mirror.ipb.de/ubuntu/",mirror.ipb.de,10 Gbps,Up to date
@@ -174,7 +174,7 @@ Germany,322 Gbps,Freie Universität Berlin,ftp://ftp.fu-berlin.de/linux/ubuntu/,
 Germany,322 Gbps,Technical University of Braunschweig,"http://ftp.rz.tu-bs.de/pub/mirror/ubuntu-packages/, ftp://ftp.rz.tu-bs.de/pub/mirror/ubuntu-packages/, rsync://ftp.rz.tu-bs.de/pub/mirror/ubuntu-packages/",ftp.rz.tu-bs.de,1 Gbps,Up to date
 Germany,322 Gbps,TU Chemnitz,"http://ftp.tu-chemnitz.de/pub/linux/ubuntu-ports/, ftp://ftp.tu-chemnitz.de/pub/linux/ubuntu-ports/",ftp.tu-chemnitz.de,1 Gbps,Up to date
 Germany,322 Gbps,TU-Ilmenau,"http://ftp.tu-ilmenau.de/mirror/ubuntu/, ftp://ftp.tu-ilmenau.de/mirror/ubuntu/",ftp.tu-ilmenau.de,1 Gbps,Up to date
-Germany,322 Gbps,Universität Bayreuth,"http://ftp.uni-bayreuth.de/linux/ubuntu/ubuntu/, ftp://ftp.uni-bayreuth.de/pub/linux/ubuntu/ubuntu/, rsync://rsync.uni-bayreuth.de/ubuntu-archive/","ftp.uni-bayreuth.de, rsync.uni-bayreuth.de",1 Gbps,Up to date
+Germany,322 Gbps,Universität Bayreuth,"http://ftp.uni-bayreuth.de/linux/ubuntu/ubuntu/, ftp://ftp.uni-bayreuth.de/pub/linux/ubuntu/ubuntu/, rsync://rsync.uni-bayreuth.de/ubuntu-archive/","rsync.uni-bayreuth.de, ftp.uni-bayreuth.de",1 Gbps,Last update unknown
 Germany,322 Gbps,Johannes Gutenberg-University Mainz,"http://ftp.uni-mainz.de/ubuntu/, ftp://ftp.uni-mainz.de/ubuntu/",ftp.uni-mainz.de,1 Gbps,Up to date
 Germany,322 Gbps,GWDG,"http://ftp5.gwdg.de/pub/linux/debian/ubuntu/, ftp://ftp5.gwdg.de/pub/linux/debian/ubuntu/, rsync://ftp5.gwdg.de/pub/linux/debian/ubuntu/",ftp5.gwdg.de,1 Gbps,Up to date
 Germany,322 Gbps,23M GmbH,"https://mirror.23m.com/ubuntu/, http://mirror.23m.com/ubuntu/, rsync://mirror.23m.com/ubuntu/",mirror.23m.com,1 Gbps,Up to date
@@ -187,12 +187,12 @@ Germany,322 Gbps,ratiokontakt GmbH,http://mirror.ratiokontakt.de/mirror/ubuntu/,
 Germany,322 Gbps,ScaleUp Technologies GmbH & Co. KG,"https://mirror.scaleuptech.com/ubuntu/, http://mirror.scaleuptech.com/ubuntu/, ftp://mirror.scaleuptech.com/ubuntu/, rsync://mirror.scaleuptech.com/ubuntu/",mirror.scaleuptech.com,1 Gbps,Up to date
 Germany,322 Gbps,WIIT AG,"https://mirror.united-gameserver.de/ubuntu/, http://mirror.united-gameserver.de/ubuntu/, rsync://mirror.united-gameserver.de/ubuntu/",mirror.united-gameserver.de,1 Gbps,Up to date
 Germany,322 Gbps,Tuxinator,"http://mirror2.tuxinator.org/ubuntu/, ftp://mirror2.tuxinator.org/ubuntu/",mirror2.tuxinator.org,1 Gbps,Up to date
-Germany,322 Gbps,University of Leipzig,"http://suse.uni-leipzig.de/pub/releases.ubuntu.com/ubuntu/, ftp://suse.uni-leipzig.de/pub/releases.ubuntu.com/ubuntu/, rsync://suse.uni-leipzig.de/ubuntu/",suse.uni-leipzig.de,1 Gbps,Up to date
+Germany,322 Gbps,University of Leipzig,"http://suse.uni-leipzig.de/pub/releases.ubuntu.com/ubuntu/, ftp://suse.uni-leipzig.de/pub/releases.ubuntu.com/ubuntu/, rsync://suse.uni-leipzig.de/ubuntu/",suse.uni-leipzig.de,1 Gbps,Last update unknown
 Germany,322 Gbps,Host Europe,"http://ftp.hosteurope.de/mirror/archive.ubuntu.com/, ftp://ftp.hosteurope.de/mirror/archive.ubuntu.com/",ftp.hosteurope.de,100 Mbps,Up to date
 Germany,322 Gbps,Funkfreunde Landshut e.V.,"http://mirror.funkfreundelandshut.de/ubuntu/, rsync://mirror.funkfreundelandshut.de/mirror/ubuntu/",mirror.funkfreundelandshut.de,45 Mbps,Up to date
-Germany,322 Gbps,Technische Universität Chemnitz,http://ftp.tu-chemnitz.de/pub/linux/ubuntu/,ftp.tu-chemnitz.de,10 Mbps,Up to date
+Germany,322 Gbps,Technische Universität Chemnitz,http://ftp.tu-chemnitz.de/pub/linux/ubuntu/,ftp.tu-chemnitz.de,10 Mbps,Last update unknown
 Greece,2 Gbps,University of Crete,"http://ftp.cc.uoc.gr/mirrors/linux/ubuntu/packages/, ftp://ftp.cc.uoc.gr/mirrors/linux/ubuntu/packages/",ftp.cc.uoc.gr,1 Gbps,Up to date
-Greece,2 Gbps,OTENET,"http://ubuntu.otenet.gr/, ftp://ftp.otenet.gr/ubuntu/","ubuntu.otenet.gr, ftp.otenet.gr",1 Gbps,Up to date
+Greece,2 Gbps,OTENET,"http://ubuntu.otenet.gr/, ftp://ftp.otenet.gr/ubuntu/","ftp.otenet.gr, ubuntu.otenet.gr",1 Gbps,Up to date
 Greenland,45 Mbps,Tele Greenland A/S,"http://mirror.greennet.gl/ubuntu/, rsync://mirror.greennet.gl/ubuntu/",mirror.greennet.gl,45 Mbps,Up to date
 Hong Kong,21 Gbps,01Link Network Services Ltd,"https://mirror.01link.hk/ubuntu/, http://mirror.01link.hk/ubuntu/",mirror.01link.hk,10 Gbps,Up to date
 Hong Kong,21 Gbps,xTom,"https://mirror.xtom.com.hk/ubuntu/, http://mirror.xtom.com.hk/ubuntu/, rsync://mirror.xtom.com.hk/repo/ubuntu/",mirror.xtom.com.hk,10 Gbps,Up to date
@@ -225,13 +225,13 @@ Indonesia,94 Gbps,PT Global Intermedia Nusantara,"https://mirror.gi.co.id/ubuntu
 Indonesia,94 Gbps,PT. Linkgo Metro Teknologi,"https://mirror.hostnic.id/ubuntu/, http://mirror.hostnic.id/ubuntu/",mirror.hostnic.id,1 Gbps,Up to date
 Indonesia,94 Gbps,Pemerintah Provinsi Papua,"https://mirror.papua.go.id/ubuntu/, http://mirror.papua.go.id/ubuntu/, rsync://mirror.papua.go.id/ubuntu/",mirror.papua.go.id,1 Gbps,Up to date
 Indonesia,94 Gbps,Politeknik Negeri Banyuwangi,http://mirror.poliwangi.ac.id/ubuntu/,mirror.poliwangi.ac.id,1 Gbps,Up to date
-Indonesia,94 Gbps,Universitas Airlangga,"https://mirror.unair.ac.id/ubuntu/, http://mirror.unair.ac.id/ubuntu/",mirror.unair.ac.id,1 Gbps,Up to date
+Indonesia,94 Gbps,Universitas Airlangga,"https://mirror.unair.ac.id/ubuntu/, http://mirror.unair.ac.id/ubuntu/",mirror.unair.ac.id,1 Gbps,Last update unknown
 Indonesia,94 Gbps,PT. Cloud Hosting Indonesia,"https://mirrors.idcloudhost.com/ubuntu/, http://mirrors.idcloudhost.com/ubuntu/, rsync://mirrors.idcloudhost.com/ubuntu/",mirrors.idcloudhost.com,1 Gbps,Up to date
 Indonesia,94 Gbps,Universitas Gadjah Mada,"http://repo.ugm.ac.id/ubuntu/, rsync://repo.ugm.ac.id/ubuntu/",repo.ugm.ac.id,1 Gbps,Up to date
 Indonesia,94 Gbps,Universitas Syiah Kuala,"https://repo.usk.ac.id/ubuntu/, http://repo.usk.ac.id/ubuntu/",repo.usk.ac.id,1 Gbps,Up to date
 Indonesia,94 Gbps,Universitas Surabaya,"http://suro.ubaya.ac.id/ubuntu/, ftp://suro.ubaya.ac.id/mirror/ubuntu/, rsync://suro.ubaya.ac.id/ubuntu/",suro.ubaya.ac.id,100 Mbps,Up to date
 Indonesia,94 Gbps,Universitas Pasundan Bandung,http://ubuntu.repo.unpas.ac.id/ubuntu/,ubuntu.repo.unpas.ac.id,2 Mbps,Up to date
-"Iran, Islamic Republic of",512 Gbps,Iranserver,"https://mirror.iranserver.com/ubuntu/, http://mirror.iranserver.com/ubuntu/",mirror.iranserver.com,100 Gbps,Up to date
+"Iran, Islamic Republic of",512 Gbps,Iranserver,"https://mirror.iranserver.com/ubuntu/, http://mirror.iranserver.com/ubuntu/",mirror.iranserver.com,100 Gbps,Last update unknown
 "Iran, Islamic Republic of",512 Gbps,HostBaran,"https://ir.archive.ubuntu.com/ubuntu/, http://ir.archive.ubuntu.com/ubuntu/, ftp://ir.archive.ubuntu.com/ubuntu/, rsync://ir.archive.ubuntu.com/ubuntu/",ir.archive.ubuntu.com,100 Gbps,Up to date
 "Iran, Islamic Republic of",512 Gbps,Mobinhost,"https://ubuntu.mobinhost.com/ubuntu/, http://ubuntu.mobinhost.com/ubuntu/, ftp://ubuntu.mobinhost.com/ubuntu/, rsync://ubuntu.mobinhost.com/ubuntu/",ubuntu.mobinhost.com,100 Gbps,Up to date
 "Iran, Islamic Republic of",512 Gbps,Pishgaman Tose Ertebatat,"https://ubuntu.pishgaman.net/ubuntu/, http://ubuntu.pishgaman.net/ubuntu/",ubuntu.pishgaman.net,100 Gbps,Up to date
@@ -263,7 +263,7 @@ Japan,294 Gbps,hashy10G ubuntu-ports,"https://mirror.hashy0917.net/ubuntu-ports/
 Japan,294 Gbps,Kairun Services,"https://mirror.kairun.jp/ubuntu/, http://mirror.kairun.jp/ubuntu/",mirror.kairun.jp,20 Gbps,Up to date
 Japan,294 Gbps,mirror.lc - Ubuntu,"https://mirror.lc/ubuntu/, http://mirror.lc/ubuntu/",mirror.lc,20 Gbps,Up to date
 Japan,294 Gbps,G4T1PR0,http://archive.g4t1.pro/ubuntu/,archive.g4t1.pro,10 Gbps,Up to date
-Japan,294 Gbps,Tsukuba WIDE,"http://ftp.tsukuba.wide.ad.jp/Linux/ubuntu/, rsync://ftp.tsukuba.wide.ad.jp/ubuntu/",ftp.tsukuba.wide.ad.jp,10 Gbps,Up to date
+Japan,294 Gbps,Tsukuba WIDE,"http://ftp.tsukuba.wide.ad.jp/Linux/ubuntu/, rsync://ftp.tsukuba.wide.ad.jp/ubuntu/",ftp.tsukuba.wide.ad.jp,10 Gbps,Last update unknown
 Japan,294 Gbps,Yamagata University,"https://linux.yz.yamagata-u.ac.jp/ubuntu/, http://linux.yz.yamagata-u.ac.jp/ubuntu/",linux.yz.yamagata-u.ac.jp,10 Gbps,Up to date
 Japan,294 Gbps,Yamagata University Ubunts  Ports,"https://linux.yz.yamagata-u.ac.jp/pub/linux/ubuntu-ports/, http://linux.yz.yamagata-u.ac.jp/pub/linux/ubuntu-ports/",linux.yz.yamagata-u.ac.jp,10 Gbps,Up to date
 Japan,294 Gbps,KuronekoServer,"https://mirrors.krnk.org/ubuntu/, http://mirrors.krnk.org/ubuntu/",mirrors.krnk.org,10 Gbps,Up to date
@@ -276,18 +276,18 @@ Kazakhstan,4 Gbps,PS Internet Company LLC,"http://mirror.ps.kz/ubuntu/, ftp://mi
 Kenya,11 Gbps,Limefiber,http://linux.limefiber.ke/ubuntu/,linux.limefiber.ke,10 Gbps,Up to date
 Kenya,11 Gbps,Liquid Telecommunications,"http://ubuntu-archive.mirror.liquidtelecom.com/ubuntu/, ftp://ubuntu-archive.mirror.liquidtelecom.com/ubuntu/",ubuntu-archive.mirror.liquidtelecom.com,1 Gbps,Up to date
 Kenya,11 Gbps,Kenya Education Network (KENET),"https://ubuntu.mirror.ac.ke/ubuntu/, http://ubuntu.mirror.ac.ke/ubuntu/, rsync://ubuntu.mirror.ac.ke/ubuntu/",ubuntu.mirror.ac.ke,100 Mbps,Up to date
-"Korea, Republic of",320 Gbps,KAIST FTP (Ubuntu),"https://ftp.kaist.ac.kr/ubuntu/, http://ftp.kaist.ac.kr/ubuntu/, ftp://ftp.kaist.ac.kr/ubuntu/, rsync://ftp.kaist.ac.kr/ubuntu/",ftp.kaist.ac.kr,100 Gbps,Up to date
+"Korea, Republic of",320 Gbps,KAIST FTP (Ubuntu),"https://ftp.kaist.ac.kr/ubuntu/, http://ftp.kaist.ac.kr/ubuntu/, ftp://ftp.kaist.ac.kr/ubuntu/, rsync://ftp.kaist.ac.kr/ubuntu/",ftp.kaist.ac.kr,100 Gbps,Last update unknown
 "Korea, Republic of",320 Gbps,KAIST FTP (Ubuntu Ports),"https://ftp.kaist.ac.kr/ubuntu-ports/, http://ftp.kaist.ac.kr/ubuntu-ports/, ftp://ftp.kaist.ac.kr/ubuntu-ports/, rsync://ftp.kaist.ac.kr/ubuntu-ports/",ftp.kaist.ac.kr,100 Gbps,Up to date
 "Korea, Republic of",320 Gbps,ROKFOSS - PROJECT MIRROR (Ubuntu),"https://mirror.or.kr/ubuntu/, http://mirror.or.kr/ubuntu/",mirror.or.kr,50 Gbps,Up to date
 "Korea, Republic of",320 Gbps,Tefexia LC,"https://kr.mirror.tefexia.net/ubuntu/, http://kr.mirror.tefexia.net/ubuntu/",kr.mirror.tefexia.net,10 Gbps,Up to date
-"Korea, Republic of",320 Gbps,ROKFOSS PROJECT - ARCHIVE,"https://mirror.krfoss.org/ubuntu/, http://mirror.krfoss.org/ubuntu/, rsync://dsync.krfoss.org/ubuntu/","dsync.krfoss.org, mirror.krfoss.org",10 Gbps,Up to date
-"Korea, Republic of",320 Gbps,Techlabs,"https://mirror.techlabs.co.kr/ubuntu/, http://mirror.techlabs.co.kr/ubuntu/, rsync://rsync.techlabs.co.kr/ubuntu/","rsync.techlabs.co.kr, mirror.techlabs.co.kr",10 Gbps,Up to date
+"Korea, Republic of",320 Gbps,ROKFOSS PROJECT - ARCHIVE,"https://mirror.krfoss.org/ubuntu/, http://mirror.krfoss.org/ubuntu/, rsync://dsync.krfoss.org/ubuntu/","mirror.krfoss.org, dsync.krfoss.org",10 Gbps,Up to date
+"Korea, Republic of",320 Gbps,Techlabs,"https://mirror.techlabs.co.kr/ubuntu/, http://mirror.techlabs.co.kr/ubuntu/, rsync://rsync.techlabs.co.kr/ubuntu/","mirror.techlabs.co.kr, rsync.techlabs.co.kr",10 Gbps,Up to date
 "Korea, Republic of",320 Gbps,PROJECT ELIV - Ubuntu,"https://mirror.eliv.digital/ubuntu/, http://mirror.eliv.digital/ubuntu/",mirror.eliv.digital,10 Gbps,Up to date
 "Korea, Republic of",320 Gbps,Yuki Network - Ubuntu,"https://mirror.yuki.net.uk/ubuntu/, http://mirror.yuki.net.uk/ubuntu/, rsync://rsync.yuki.net.uk/ubuntu/","rsync.yuki.net.uk, mirror.yuki.net.uk",10 Gbps,Up to date
-"Korea, Republic of",320 Gbps,Yuki Network - Ubuntu Ports,"https://mirror.yuki.net.uk/ubuntu-ports/, http://mirror.yuki.net.uk/ubuntu-ports/, rsync://rsync.yuki.net.uk/ubuntu-ports/","rsync.yuki.net.uk, mirror.yuki.net.uk",10 Gbps,Up to date
+"Korea, Republic of",320 Gbps,Yuki Network - Ubuntu Ports,"https://mirror.yuki.net.uk/ubuntu-ports/, http://mirror.yuki.net.uk/ubuntu-ports/, rsync://rsync.yuki.net.uk/ubuntu-ports/","rsync.yuki.net.uk, mirror.yuki.net.uk",10 Gbps,Last update unknown
 "Korea, Republic of",320 Gbps,Kakao Corp.,"https://mirror.kakao.com/ubuntu/, http://mirror.kakao.com/ubuntu/",mirror.kakao.com,2 Gbps,Up to date
-"Korea, Republic of",320 Gbps,zzuniMirror - Ubuntu Archive,"https://mirror.zzunipark.com/ubuntu/, http://mirror.zzunipark.com/ubuntu/, rsync://rsync.mirror.zzunipark.com/ubuntu/","rsync.mirror.zzunipark.com, mirror.zzunipark.com",2 Gbps,Up to date
-"Korea, Republic of",320 Gbps,zzuniMirror - Ubuntu Ports,"https://mirror.zzunipark.com/ubuntu-ports/, http://mirror.zzunipark.com/ubuntu-ports/, rsync://rsync.mirror.zzunipark.com/ubuntu-ports/","rsync.mirror.zzunipark.com, mirror.zzunipark.com",2 Gbps,Up to date
+"Korea, Republic of",320 Gbps,zzuniMirror - Ubuntu Archive,"https://mirror.zzunipark.com/ubuntu/, http://mirror.zzunipark.com/ubuntu/, rsync://rsync.mirror.zzunipark.com/ubuntu/","mirror.zzunipark.com, rsync.mirror.zzunipark.com",2 Gbps,Up to date
+"Korea, Republic of",320 Gbps,zzuniMirror - Ubuntu Ports,"https://mirror.zzunipark.com/ubuntu-ports/, http://mirror.zzunipark.com/ubuntu-ports/, rsync://rsync.mirror.zzunipark.com/ubuntu-ports/","mirror.zzunipark.com, rsync.mirror.zzunipark.com",2 Gbps,Last update unknown
 "Korea, Republic of",320 Gbps,LANET,"https://ftp.lanet.kr/ubuntu/, http://ftp.lanet.kr/ubuntu/, rsync://ftp.lanet.kr/ubuntu/",ftp.lanet.kr,1 Gbps,Up to date
 "Korea, Republic of",320 Gbps,Elice Inc.,"https://mirror.elice.io/ubuntu/, http://mirror.elice.io/ubuntu/",mirror.elice.io,1 Gbps,Up to date
 "Korea, Republic of",320 Gbps,Wonchan Mirror - Ubuntu,"https://mirror.wonchan.net/ubuntu/, http://mirror.wonchan.net/ubuntu/, rsync://mirror.wonchan.net/ubuntu/",mirror.wonchan.net,1 Gbps,Up to date
@@ -296,7 +296,7 @@ Kyrgyzstan,1 Gbps,SHORO CJSC,http://mir.linux.kg/ubuntu/,mir.linux.kg,1 Gbps,Up 
 Latvia,22 Gbps,University of Latvia,"https://ftp.linux.edu.lv/ubuntu/, http://ftp.linux.edu.lv/ubuntu/, ftp://ftp.linux.edu.lv/ubuntu/, rsync://ftp.linux.edu.lv/ubuntu/",ftp.linux.edu.lv,10 Gbps,Up to date
 Latvia,22 Gbps,SIA VEESP,http://mirror.veesp.com/ubuntu/,mirror.veesp.com,10 Gbps,Up to date
 Latvia,22 Gbps,CloudHosting SIA,http://mirror.cloudhosting.lv/ubuntu/,mirror.cloudhosting.lv,1 Gbps,Up to date
-Latvia,22 Gbps,koyanet.lv,"https://ubuntu.koyanet.lv/ubuntu/, http://ubuntu.koyanet.lv/ubuntu/",ubuntu.koyanet.lv,1 Gbps,Up to date
+Latvia,22 Gbps,koyanet.lv,"https://ubuntu.koyanet.lv/ubuntu/, http://ubuntu.koyanet.lv/ubuntu/",ubuntu.koyanet.lv,1 Gbps,Last update unknown
 Lithuania,22 Gbps,"Informacinės sistemos ir technologijos, UAB logotipas Informacinės sistemos ir technologijos, UAB","https://mirror.bacloud.com/ubuntu-mirror/archive/, http://mirror.bacloud.com/ubuntu-mirror/archive/, rsync://mirror.bacloud.com/ubuntu-mirror/",mirror.bacloud.com,10 Gbps,Up to date
 Lithuania,22 Gbps,VPSnet.com,"https://mirror.vpsnet.com/ubuntu/, http://mirror.vpsnet.com/ubuntu/",mirror.vpsnet.com,10 Gbps,Up to date
 Lithuania,22 Gbps,Interneto Vizija,http://ubuntu-archive.mirror.serveriai.lt/,ubuntu-archive.mirror.serveriai.lt,1 Gbps,Up to date
@@ -307,19 +307,19 @@ Luxembourg,1 Gbps,root S.A.,"http://ubuntu.mirror.root.lu/ubuntu/, ftp://mirror.
 "Macedonia, Republic of",21 Gbps,A1 Makedonija,"http://mirror.a1.mk/ubuntu/, rsync://mirror.a1.mk/ubuntu/",mirror.a1.mk,10 Gbps,Up to date
 "Macedonia, Republic of",21 Gbps,Macedonian Telecom,"http://mirror.t-home.mk/ubuntu/, rsync://mirror.t-home.mk/ubuntu/",mirror.t-home.mk,1 Gbps,Up to date
 Madagascar,1 Gbps,Telma,http://ubuntu.dts.mg/ubuntu/,ubuntu.dts.mg,1 Gbps,Up to date
-Malaysia,3 Gbps,GB Network Solutions,"https://mirrors.gbnetwork.com/ubuntu/, http://mirrors.gbnetwork.com/ubuntu/, rsync://mirrors.gbnetwork.com/ubuntu/",mirrors.gbnetwork.com,1 Gbps,Up to date
+Malaysia,3 Gbps,GB Network Solutions,"https://mirrors.gbnetwork.com/ubuntu/, http://mirrors.gbnetwork.com/ubuntu/, rsync://mirrors.gbnetwork.com/ubuntu/",mirrors.gbnetwork.com,1 Gbps,Last update unknown
 Malaysia,3 Gbps,IPServerone Solutions Sdn Bhd,"https://mirrors.ipserverone.com/ubuntu/, http://mirrors.ipserverone.com/ubuntu/, rsync://mirrors.ipserverone.com/ubuntu/",mirrors.ipserverone.com,1 Gbps,Up to date
 Malaysia,3 Gbps,Gigabit Hosting Sdn Bhd,"https://ubuntu.mirror.thegigabit.com/ubuntu/, http://ubuntu.mirror.thegigabit.com/ubuntu/",ubuntu.mirror.thegigabit.com,1 Gbps,Up to date
 Malaysia,3 Gbps,Tuxuri,"https://ubuntu.tuxuri.com/ubuntu/, http://ubuntu.tuxuri.com/ubuntu/",ubuntu.tuxuri.com,100 Mbps,Up to date
 "Moldova, Republic of",21 Gbps,Trabia-Network,"http://mirror.as43289.net/ubuntu/, ftp://mirror.as43289.net/ubuntu/, rsync://mirror.as43289.net/ubuntu/",mirror.as43289.net,10 Gbps,Up to date
 "Moldova, Republic of",21 Gbps,iHost,"https://mirror.ihost.md/ubuntu/, http://mirror.ihost.md/ubuntu/, rsync://mirror.ihost.md/ubuntu/",mirror.ihost.md,10 Gbps,Up to date
-"Moldova, Republic of",21 Gbps,Hosthink Dedicated Servers,"https://mirror.hosthink.net/ubuntu/, http://mirror.hosthink.net/ubuntu/",mirror.hosthink.net,1 Gbps,Up to date
-Morocco,10 Gbps,MARWAN,"https://mirror.marwan.ma/ubuntu/, http://mirror.marwan.ma/ubuntu/, rsync://mirror.marwan.ma/ubuntu/",mirror.marwan.ma,10 Gbps,Up to date
+"Moldova, Republic of",21 Gbps,Hosthink Dedicated Servers,"https://mirror.hosthink.net/ubuntu/, http://mirror.hosthink.net/ubuntu/",mirror.hosthink.net,1 Gbps,Last update unknown
+Morocco,10 Gbps,MARWAN,"https://mirror.marwan.ma/ubuntu/, http://mirror.marwan.ma/ubuntu/, rsync://mirror.marwan.ma/ubuntu/",mirror.marwan.ma,10 Gbps,Last update unknown
 Namibia,100 Mbps,Namibia University of Science and Technology,http://download.nust.na/pub/ubuntu/ubuntu/,download.nust.na,100 Mbps,Up to date
 Netherlands,205 Gbps,TrueFullstaq B.V.,http://ubuntu.mirror.true.nl/ubuntu/,ubuntu.mirror.true.nl,20 Gbps,Up to date
 Netherlands,205 Gbps,BIT B.V.,"http://nl.archive.ubuntu.com/ubuntu/, rsync://nl.archive.ubuntu.com/ubuntu/",nl.archive.ubuntu.com,10 Gbps,Up to date
 Netherlands,205 Gbps,NLUUG,"http://ftp.nluug.nl/os/Linux/distr/ubuntu/, ftp://ftp.nluug.nl/pub/os/Linux/distr/ubuntu/, rsync://ftp.nluug.nl/ubuntu/",ftp.nluug.nl,10 Gbps,Up to date
-Netherlands,205 Gbps,"University of Twente, The Netherlands","http://ftp.snt.utwente.nl/pub/os/linux/ubuntu/, ftp://ftp.snt.utwente.nl/pub/os/linux/ubuntu/",ftp.snt.utwente.nl,10 Gbps,Up to date
+Netherlands,205 Gbps,"University of Twente, The Netherlands","http://ftp.snt.utwente.nl/pub/os/linux/ubuntu/, ftp://ftp.snt.utwente.nl/pub/os/linux/ubuntu/",ftp.snt.utwente.nl,10 Gbps,Last update unknown
 Netherlands,205 Gbps,bgp.rodeo,"https://mirror.bgp.rodeo/ubuntu/, http://mirror.bgp.rodeo/ubuntu/, rsync://mirror.bgp.rodeo/ubuntu/",mirror.bgp.rodeo,10 Gbps,Up to date
 Netherlands,205 Gbps,ColoCenter bv,"http://mirror.colocenter.nl/ubuntu/, rsync://mirror.colocenter.nl/ubuntu/",mirror.colocenter.nl,10 Gbps,Up to date
 Netherlands,205 Gbps,Lyra Hosting,"https://mirror.lyrahosting.com/ubuntuarchive/, http://mirror.lyrahosting.com/ubuntuarchive/, ftp://mirror.lyrahosting.com/ubuntuarchive/, rsync://mirror.lyrahosting.com/ubuntuarchive/",mirror.lyrahosting.com,10 Gbps,Up to date
@@ -342,7 +342,7 @@ Netherlands,205 Gbps,DigitalRepository.eu,"https://mirror.digitalrepository.eu/u
 Netherlands,205 Gbps,Kamatera Inc.,http://mirror.eu.kamatera.com/ubuntu/,mirror.eu.kamatera.com,1 Gbps,Up to date
 Netherlands,205 Gbps,AS215296,"https://mirror.nl.as215296.net/ubuntu/, http://mirror.nl.as215296.net/ubuntu/, rsync://mirror.nl.as215296.net/ubuntu/",mirror.nl.as215296.net,1 Gbps,Up to date
 Netherlands,205 Gbps,Previder B.V.,"https://mirror.previder.nl/ubuntu/, http://mirror.previder.nl/ubuntu/",mirror.previder.nl,1 Gbps,Up to date
-Netherlands,205 Gbps,Evoluso.com,"https://mirrors.evoluso.com/ubuntu/, http://mirrors.evoluso.com/ubuntu/",mirrors.evoluso.com,1 Gbps,Up to date
+Netherlands,205 Gbps,Evoluso.com,"https://mirrors.evoluso.com/ubuntu/, http://mirrors.evoluso.com/ubuntu/",mirrors.evoluso.com,1 Gbps,Last update unknown
 Netherlands,205 Gbps,FlokiNET,"https://nl.mirror.flokinet.net/ubuntu/, http://nl.mirror.flokinet.net/ubuntu/, rsync://nl.mirror.flokinet.net/ubuntu/",nl.mirror.flokinet.net,1 Gbps,Up to date
 Netherlands,205 Gbps,Ftpserv-tudelft-nl,ftp://ftpserv.tudelft.nl/pub/Linux/archive.ubuntu.com/,ftpserv.tudelft.nl,10 Mbps,Up to date
 New Caledonia,6 Gbps,OFFRATEL / LAGOON,"http://ubuntu.lagoon.nc/ubuntu/, ftp://ubuntu.lagoon.nc/ubuntu/, rsync://ubuntu.lagoon.nc/ubuntu/",ubuntu.lagoon.nc,4 Gbps,Up to date
@@ -356,8 +356,8 @@ Norway,32 Gbps,Institute of Marine Research,"https://ubuntu.hi.no/archive/, http
 Norway,32 Gbps,UNINETT/University of Oslo,"http://ftp.uninett.no/ubuntu/, ftp://ftp.uninett.no/ubuntu/, rsync://ftp.uninett.no/ubuntu/",ftp.uninett.no,1 Gbps,Up to date
 Norway,32 Gbps,University of Bergen,"http://ubuntu.uib.no/archive/, ftp://ubuntu.uib.no/pub/Linux/Distributions/ubuntu/archive/, rsync://ubuntu.uib.no/ubuntu-archive/",ubuntu.uib.no,1 Gbps,Up to date
 Philippines,1 Gbps,RISE,"http://mirror.rise.ph/ubuntu/, ftp://mirror.rise.ph/ubuntu/",mirror.rise.ph,1 Gbps,Up to date
-Poland,51 Gbps,Politechnika Gdanska  / CI TASK,"https://ubuntu.task.gda.pl/ubuntu/, http://ubuntu.task.gda.pl/ubuntu/, ftp://ubuntu.task.gda.pl/ubuntu/, rsync://ubuntu.task.gda.pl/ubuntu/",ubuntu.task.gda.pl,20 Gbps,Up to date
-Poland,51 Gbps,ICM - Interdisciplinary Centre for Mathematical and Computational Modelling,"http://ftp.icm.edu.pl/pub/Linux/ubuntu/, ftp://ftp.icm.edu.pl/pub/Linux/ubuntu/, rsync://rsync.icm.edu.pl/pub/Linux/ubuntu/","rsync.icm.edu.pl, ftp.icm.edu.pl",10 Gbps,Up to date
+Poland,51 Gbps,Politechnika Gdanska  / CI TASK,"https://ubuntu.task.gda.pl/ubuntu/, http://ubuntu.task.gda.pl/ubuntu/, ftp://ubuntu.task.gda.pl/ubuntu/, rsync://ubuntu.task.gda.pl/ubuntu/",ubuntu.task.gda.pl,20 Gbps,Last update unknown
+Poland,51 Gbps,ICM - Interdisciplinary Centre for Mathematical and Computational Modelling,"http://ftp.icm.edu.pl/pub/Linux/ubuntu/, ftp://ftp.icm.edu.pl/pub/Linux/ubuntu/, rsync://rsync.icm.edu.pl/pub/Linux/ubuntu/","ftp.icm.edu.pl, rsync.icm.edu.pl",10 Gbps,Up to date
 Poland,51 Gbps,Poznan Supercomputing and Networking Center,"https://ftp.psnc.pl/linux/ubuntu/, http://ftp.psnc.pl/linux/ubuntu/",ftp.psnc.pl,10 Gbps,Up to date
 Poland,51 Gbps,Miejska Sieć Komputerowa LODMAN / Politechnika Łódzka UCI,"http://ubuntu.man.lodz.pl/ubuntu/, ftp://ubuntu.man.lodz.pl/ubuntu/, rsync://ubuntu.man.lodz.pl/ubuntu/",ubuntu.man.lodz.pl,10 Gbps,Up to date
 Poland,51 Gbps,AGH University of Science and Technology,"http://ftp.agh.edu.pl/ubuntu/, ftp://ftp.agh.edu.pl/ubuntu/",ftp.agh.edu.pl,1 Gbps,Up to date
@@ -411,14 +411,14 @@ South Africa,3 Gbps,HOSTAFRICA,http://mirror.hostafrica.co.za/ubuntu/,mirror.hos
 South Africa,3 Gbps,South African Mirror Project,"https://ubuntu.mirror.net.za/, http://ubuntu.mirror.net.za/",ubuntu.mirror.net.za,1 Gbps,Up to date
 South Africa,3 Gbps,Rain,http://ubuntu.mirror.rain.co.za/ubuntu/,ubuntu.mirror.rain.co.za,1 Gbps,Up to date
 Spain,31 Gbps,Raiola Networks,"http://mirror.raiolanetworks.com/ubuntu/, rsync://mirror.raiolanetworks.com/ubuntu/",mirror.raiolanetworks.com,20 Gbps,Up to date
-Spain,31 Gbps,Oficina de Software Libre - CIXUG,"https://ftp.udc.es/ubuntu/, http://ftp.udc.es/ubuntu/",ftp.udc.es,2 Gbps,Up to date
+Spain,31 Gbps,Oficina de Software Libre - CIXUG,"https://ftp.udc.es/ubuntu/, http://ftp.udc.es/ubuntu/",ftp.udc.es,2 Gbps,Last update unknown
 Spain,31 Gbps,Laboratorios Docentes Linux EIF - URJC (Universidad Rey Juan Carlos),https://labs.eif.urjc.es/mirror/ubuntu/,labs.eif.urjc.es,2 Gbps,Up to date
 Spain,31 Gbps,CICA,"http://ubuntu.cica.es/ubuntu/, ftp://ubuntu.cica.es/ubuntu/, rsync://ubuntu.cica.es/ubuntu/",ubuntu.cica.es,2 Gbps,Up to date
 Spain,31 Gbps,Caliu,http://ftp.caliu.cat/pub/distribucions/ubuntu/archive/,ftp.caliu.cat,1 Gbps,Up to date
 Spain,31 Gbps,CSUC,"https://ftp.csuc.cat/ubuntu/archive/, http://ftp.csuc.cat/ubuntu/archive/, ftp://ftp.csuc.cat/ubuntu/archive/, rsync://ftp.csuc.cat/ubuntu/archive/",ftp.csuc.cat,1 Gbps,Up to date
 Spain,31 Gbps,Universidad de Zaragoza,"http://softlibre.unizar.es/ubuntu/archive/, ftp://softlibre.unizar.es/ubuntu/archive/",softlibre.unizar.es,1 Gbps,Up to date
 Spain,31 Gbps,Diputación de Pontevedra,"https://ubuntu.depo.gal/, http://ubuntu.depo.gal/",ubuntu.depo.gal,1 Gbps,Up to date
-Spain,31 Gbps,Universidade de Vigo,"https://ubuntu.uvigo.es/, http://ubuntu.uvigo.es/, ftp://ftp.uvigo.es/ubuntu/","ftp.uvigo.es, ubuntu.uvigo.es",1 Gbps,Up to date
+Spain,31 Gbps,Universidade de Vigo,"https://ubuntu.uvigo.es/, http://ubuntu.uvigo.es/, ftp://ftp.uvigo.es/ubuntu/","ubuntu.uvigo.es, ftp.uvigo.es",1 Gbps,Up to date
 Spain,31 Gbps,GRN Serveis telemàtics,"http://ubuntu.grn.cat/ubuntu/, ftp://ubuntu.grn.cat/ubuntu/",ubuntu.grn.cat,100 Mbps,Up to date
 Sweden,62 Gbps,"Academic Computer Club, Umeå University","http://ftp.acc.umu.se/ubuntu/, ftp://ftp.acc.umu.se/ubuntu/, rsync://ftp.acc.umu.se/ubuntu/",ftp.acc.umu.se,20 Gbps,Up to date
 Sweden,62 Gbps,Zyner,"https://mirror.zyner.org/ubuntu/, http://mirror.zyner.org/ubuntu/, rsync://mirror.zyner.org/ubuntu/",mirror.zyner.org,20 Gbps,Up to date
@@ -436,11 +436,11 @@ Switzerland,101 Gbps,VELDEN Media Service,"https://mirror.velden.media/ubuntu/, 
 Switzerland,101 Gbps,Adfinis & Exoscale,"https://pkg.adfinis-on-exoscale.ch/ubuntu/, http://pkg.adfinis-on-exoscale.ch/ubuntu/",pkg.adfinis-on-exoscale.ch,10 Gbps,Up to date
 Switzerland,101 Gbps,"ETH Zürich, ISG D-PHYS","https://ubuntu.ethz.ch/ubuntu/, http://ubuntu.ethz.ch/ubuntu/, ftp://ubuntu.ethz.ch/ubuntu/, rsync://ubuntu.ethz.ch/ubuntu/",ubuntu.ethz.ch,10 Gbps,Up to date
 Switzerland,101 Gbps,Adfinis AG,http://pkg.adfinis.com/ubuntu/,pkg.adfinis.com,1 Gbps,Up to date
-Taiwan,351 Gbps,Taiwan Digital Streaming Co. (archive),"https://mirror.twds.com.tw/ubuntu/, http://mirror.twds.com.tw/ubuntu/, rsync://mirror.twds.com.tw/ubuntu/",mirror.twds.com.tw,100 Gbps,Up to date
+Taiwan,351 Gbps,Taiwan Digital Streaming Co. (archive),"https://mirror.twds.com.tw/ubuntu/, http://mirror.twds.com.tw/ubuntu/, rsync://mirror.twds.com.tw/ubuntu/",mirror.twds.com.tw,100 Gbps,Last update unknown
 Taiwan,351 Gbps,Taiwan Digital Streaming Co. (ports),"https://mirror.twds.com.tw/ubuntu-ports/, http://mirror.twds.com.tw/ubuntu-ports/, rsync://mirror.twds.com.tw/ubuntu-ports/",mirror.twds.com.tw,100 Gbps,Up to date
 Taiwan,351 Gbps,Blendbyte Inc.,"https://tw1.mirror.blendbyte.net/ubuntu/, http://tw1.mirror.blendbyte.net/ubuntu/",tw1.mirror.blendbyte.net,100 Gbps,Up to date
 Taiwan,351 Gbps,"NCHC, Taiwan","http://free.nchc.org.tw/ubuntu/, ftp://free.nchc.org.tw/ubuntu",free.nchc.org.tw,20 Gbps,Up to date
-Taiwan,351 Gbps,Free Software Lab,"http://ftp.tw.debian.org/ubuntu/, ftp://ftp.tw.debian.org/ubuntu/, rsync://ftp.tw.debian.org/ubuntu/",ftp.tw.debian.org,10 Gbps,Up to date
+Taiwan,351 Gbps,Free Software Lab,"http://ftp.tw.debian.org/ubuntu/, ftp://ftp.tw.debian.org/ubuntu/, rsync://ftp.tw.debian.org/ubuntu/",ftp.tw.debian.org,10 Gbps,Last update unknown
 Taiwan,351 Gbps,NCKU CCNS,"https://ubuntu.ccns.ncku.edu.tw/ubuntu/, http://ubuntu.ccns.ncku.edu.tw/ubuntu/, rsync://ubuntu.ccns.ncku.edu.tw/ubuntu/",ubuntu.ccns.ncku.edu.tw,10 Gbps,Up to date
 Taiwan,351 Gbps,Ubuntu-TW,"https://ftp.ubuntu-tw.net/ubuntu/, http://ftp.ubuntu-tw.net/ubuntu/, ftp://ftp.ubuntu-tw.net/ubuntu/, rsync://ftp.ubuntu-tw.org/ubuntu/","ftp.ubuntu-tw.org, ftp.ubuntu-tw.net",4 Gbps,Up to date
 Taiwan,351 Gbps,OSSPlanet,"https://mirror.ossplanet.net/ubuntu/, http://mirror.ossplanet.net/ubuntu/, ftp://mirror.ossplanet.net/ubuntu/, rsync://mirror.ossplanet.net/ubuntu/",mirror.ossplanet.net,4 Gbps,Up to date
@@ -479,14 +479,14 @@ United Kingdom,110 Gbps,Sky ISP UK,"http://a.mirror.uk.isp.sky/archive.ubuntu.or
 United Kingdom,110 Gbps,Sky ISP UK,"http://b.mirror.uk.isp.sky/archive.ubuntu.org/ubuntu/, rsync://b.mirror.uk.isp.sky/archive.ubuntu.org/ubuntu/",b.mirror.uk.isp.sky,10 Gbps,Up to date
 United Kingdom,110 Gbps,Exascale,"https://downloads.exascale.co.uk/ubuntu/, http://downloads.exascale.co.uk/ubuntu/",downloads.exascale.co.uk,10 Gbps,Up to date
 United Kingdom,110 Gbps,UK Dedicated Servers Ltd,"http://mirror.cov.ukservers.com/ubuntu/, ftp://mirror.cov.ukservers.com/ubuntu/",mirror.cov.ukservers.com,10 Gbps,Up to date
-United Kingdom,110 Gbps,Freethought Internet,"https://mirror.freethought-internet.co.uk/ubuntu/, http://mirror.freethought-internet.co.uk/ubuntu/, rsync://mirror.freethought-internet.co.uk/ubuntu/",mirror.freethought-internet.co.uk,10 Gbps,Up to date
+United Kingdom,110 Gbps,Freethought Internet,"https://mirror.freethought-internet.co.uk/ubuntu/, http://mirror.freethought-internet.co.uk/ubuntu/, rsync://mirror.freethought-internet.co.uk/ubuntu/",mirror.freethought-internet.co.uk,10 Gbps,Last update unknown
 United Kingdom,110 Gbps,Server.net,"https://mirror.server.net/ubuntu/, http://mirror.server.net/ubuntu/",mirror.server.net,10 Gbps,Up to date
 United Kingdom,110 Gbps,Vorboss Ltd,http://mirror.vorboss.net/ubuntu-archive/,mirror.vorboss.net,10 Gbps,Up to date
 United Kingdom,110 Gbps,UKFast,"http://mirrors.ukfast.co.uk/sites/archive.ubuntu.com/, ftp://mirrors.ukfast.co.uk/archive.ubuntu.com/, rsync://mirrors.ukfast.co.uk/archive.ubuntu.com/",mirrors.ukfast.co.uk,10 Gbps,Up to date
-United Kingdom,110 Gbps,University Of Kent UK Mirror Service,"http://www.mirrorservice.org/sites/archive.ubuntu.com/ubuntu/, ftp://ftp.mirrorservice.org/sites/archive.ubuntu.com/ubuntu/, rsync://rsync.mirrorservice.org/archive.ubuntu.com/ubuntu/","rsync.mirrorservice.org, www.mirrorservice.org, ftp.mirrorservice.org",10 Gbps,Up to date
+United Kingdom,110 Gbps,University Of Kent UK Mirror Service,"http://www.mirrorservice.org/sites/archive.ubuntu.com/ubuntu/, ftp://ftp.mirrorservice.org/sites/archive.ubuntu.com/ubuntu/, rsync://rsync.mirrorservice.org/archive.ubuntu.com/ubuntu/","ftp.mirrorservice.org, rsync.mirrorservice.org, www.mirrorservice.org",10 Gbps,Up to date
 United Kingdom,110 Gbps,Clouvider,"https://uk.mirrors.clouvider.net/ubuntu/, http://uk.mirrors.clouvider.net/ubuntu/",uk.mirrors.clouvider.net,10 Gbps,Up to date
 United Kingdom,110 Gbps,XILO Communications Ltd.,"http://mirror.as29550.net/archive.ubuntu.com/, ftp://mirror.as29550.net/archive.ubuntu.com/",mirror.as29550.net,1 Gbps,Up to date
-United Kingdom,110 Gbps,Bytemark Hosting,"http://mirror.bytemark.co.uk/ubuntu/, ftp://mirror.bytemark.co.uk/ubuntu/, rsync://mirror.bytemark.co.uk/ubuntu/",mirror.bytemark.co.uk,1 Gbps,Up to date
+United Kingdom,110 Gbps,Bytemark Hosting,"http://mirror.bytemark.co.uk/ubuntu/, ftp://mirror.bytemark.co.uk/ubuntu/, rsync://mirror.bytemark.co.uk/ubuntu/",mirror.bytemark.co.uk,1 Gbps,Last update unknown
 United Kingdom,110 Gbps,Kamatera Inc.,http://mirror.eu-lo.kamatera.com/ubuntu/,mirror.eu-lo.kamatera.com,1 Gbps,Up to date
 United Kingdom,110 Gbps,Marcus N,"https://mirror.marcusn.net/ubuntu/, http://mirror.marcusn.net/ubuntu/, rsync://mirror.marcusn.net/ubuntu/",mirror.marcusn.net,1 Gbps,Up to date
 United Kingdom,110 Gbps,Mythic Beasts Ltd,http://mirror.mythic-beasts.com/ubuntu/,mirror.mythic-beasts.com,1 Gbps,Up to date
@@ -514,7 +514,7 @@ United States,783 Gbps,University of Arizona,"http://mirror.arizona.edu/ubuntu/,
 United States,783 Gbps,Old Dominion University,"https://mirror.cs.odu.edu/ubuntu/, http://mirror.cs.odu.edu/ubuntu/",mirror.cs.odu.edu,10 Gbps,Up to date
 United States,783 Gbps,Fremont Cabal Internet Exchange,"https://mirror.fcix.net/ubuntu/, http://mirror.fcix.net/ubuntu/",mirror.fcix.net,10 Gbps,Up to date
 United States,783 Gbps,Hoobly Classifieds,"https://mirror.hoobly.com/ubuntu/, http://mirror.hoobly.com/ubuntu/",mirror.hoobly.com,10 Gbps,Up to date
-United States,783 Gbps,University of Michigan ITS,"https://mirror.its.umich.edu/ubuntu/, http://mirror.its.umich.edu/ubuntu/, rsync://mirror.its.umich.edu/ubuntu/",mirror.its.umich.edu,10 Gbps,Up to date
+United States,783 Gbps,University of Michigan ITS,"https://mirror.its.umich.edu/ubuntu/, http://mirror.its.umich.edu/ubuntu/, rsync://mirror.its.umich.edu/ubuntu/",mirror.its.umich.edu,10 Gbps,Last update unknown
 United States,783 Gbps,Latigo WiFi,"https://mirror.latigo.net/ubuntu/, rsync://mirror.latigo.net/ubuntu/",mirror.latigo.net,10 Gbps,Up to date
 United States,783 Gbps,Liberty Connect,"https://mirror.liberty-connect.com/ubuntu/, http://mirror.liberty-connect.com/ubuntu/, rsync://mirror.liberty-connect.com/ubuntu/",mirror.liberty-connect.com,10 Gbps,Up to date
 United States,783 Gbps,Limestone Networks,"https://mirror.lstn.net/ubuntu/, http://mirror.lstn.net/ubuntu/, rsync://mirror.lstn.net/ubuntu/",mirror.lstn.net,10 Gbps,Up to date
@@ -523,14 +523,14 @@ United States,783 Gbps,Nodes Direct,"http://mirror.nodesdirect.com/ubuntu/, ftp:
 United States,783 Gbps,"ServaxNet, LLC.","https://mirror.servaxnet.com/ubuntu/, http://mirror.servaxnet.com/ubuntu/",mirror.servaxnet.com,10 Gbps,Up to date
 United States,783 Gbps,ServerForge LLC,"https://mirror.ubuntu.serverforge.org/, http://mirror.ubuntu.serverforge.org/",mirror.ubuntu.serverforge.org,10 Gbps,Up to date
 United States,783 Gbps,University of Maryland,"https://mirror.umd.edu/ubuntu/, http://mirror.umd.edu/ubuntu/, rsync://mirror.umd.edu/ubuntu/",mirror.umd.edu,10 Gbps,Up to date
-United States,783 Gbps,"LeaseWeb USA, Inc","https://mirror.us.leaseweb.net/ubuntu/, http://mirror.us.leaseweb.net/ubuntu/, ftp://mirror.us.leaseweb.net/ubuntu/, rsync://mirror.us.leaseweb.net/ubuntu/",mirror.us.leaseweb.net,10 Gbps,Up to date
+United States,783 Gbps,"LeaseWeb USA, Inc","https://mirror.us.leaseweb.net/ubuntu/, http://mirror.us.leaseweb.net/ubuntu/, ftp://mirror.us.leaseweb.net/ubuntu/, rsync://mirror.us.leaseweb.net/ubuntu/",mirror.us.leaseweb.net,10 Gbps,Last update unknown
 United States,783 Gbps,Spartan Linux Users Group,"https://mirrors.egr.msu.edu/ubuntu/, http://mirrors.egr.msu.edu/ubuntu/",mirrors.egr.msu.edu,10 Gbps,Up to date
-United States,783 Gbps,Rochester Institute of Technology,"http://mirrors.rit.edu/ubuntu/, ftp://mirrors.rit.edu/ubuntu/",mirrors.rit.edu,10 Gbps,Up to date
+United States,783 Gbps,Rochester Institute of Technology,"http://mirrors.rit.edu/ubuntu/, ftp://mirrors.rit.edu/ubuntu/",mirrors.rit.edu,10 Gbps,Last update unknown
 United States,783 Gbps,Snowcloud Services,"https://mirrors.tscak.com/ubuntu/, http://mirrors.tscak.com/ubuntu/",mirrors.tscak.com,10 Gbps,Up to date
 United States,783 Gbps,US Internet,"http://mirrors.usinternet.com/ubuntu/archive/, rsync://mirrors.usinternet.com/ubuntu-archive/",mirrors.usinternet.com,10 Gbps,Up to date
 United States,783 Gbps,xTom,"https://mirrors.xtom.com/ubuntu/, http://mirrors.xtom.com/ubuntu/, rsync://mirrors.xtom.com/ubuntu/",mirrors.xtom.com,10 Gbps,Up to date
-United States,783 Gbps,Clouvider,"https://nyc.mirrors.clouvider.net/ubuntu/, http://nyc.mirrors.clouvider.net/ubuntu/",nyc.mirrors.clouvider.net,10 Gbps,Up to date
-United States,783 Gbps,Purdue Linux Users Group,"http://plug-mirror.rcac.purdue.edu/ubuntu/, ftp://plug-mirror.rcac.purdue.edu/ubuntu/, rsync://plug-mirror.rcac.purdue.edu/ubuntu/",plug-mirror.rcac.purdue.edu,10 Gbps,Up to date
+United States,783 Gbps,Clouvider,"https://nyc.mirrors.clouvider.net/ubuntu/, http://nyc.mirrors.clouvider.net/ubuntu/",nyc.mirrors.clouvider.net,10 Gbps,Last update unknown
+United States,783 Gbps,Purdue Linux Users Group,"http://plug-mirror.rcac.purdue.edu/ubuntu/, ftp://plug-mirror.rcac.purdue.edu/ubuntu/, rsync://plug-mirror.rcac.purdue.edu/ubuntu/",plug-mirror.rcac.purdue.edu,10 Gbps,Last update unknown
 United States,783 Gbps,University of Utah,"http://ubuntu.cs.utah.edu/ubuntu/, ftp://ubuntu.cs.utah.edu/ubuntu/ubuntu/, rsync://ubuntu.cs.utah.edu/ubuntu/",ubuntu.cs.utah.edu,10 Gbps,Up to date
 United States,783 Gbps,Constant.com,http://ubuntu.mirror.constant.com/,ubuntu.mirror.constant.com,10 Gbps,Up to date
 United States,783 Gbps,Shasta County Office of Education,"https://ubuntu.mirror.shastacoe.net/ubuntu/, http://ubuntu.mirror.shastacoe.net/ubuntu/, rsync://ubuntu.mirror.shastacoe.net/ubuntu/",ubuntu.mirror.shastacoe.net,10 Gbps,Up to date
@@ -542,7 +542,7 @@ United States,783 Gbps,Kernel.org,"http://mirrors.us.kernel.org/ubuntu/, ftp://m
 United States,783 Gbps,Dakota State University,"https://repo.ialab.dsu.edu/ubuntu/, http://repo.ialab.dsu.edu/ubuntu/",repo.ialab.dsu.edu,2 Gbps,Up to date
 United States,783 Gbps,OSU Open Source Lab,"http://ubuntu.osuosl.org/ubuntu/, ftp://ubuntu.osuosl.org/pub/ubuntu/, rsync://ubuntu.osuosl.org/ubuntu/",ubuntu.osuosl.org,2 Gbps,Up to date
 United States,783 Gbps,University of South Florida,"http://ftp.usf.edu/pub/ubuntu/, ftp://ftp.usf.edu/pub/ubuntu/",ftp.usf.edu,1 Gbps,Up to date
-United States,783 Gbps,Virginia Tech,"http://mirror.cc.vt.edu/pub2/ubuntu/, ftp://mirror.cc.vt.edu/pub2/ubuntu/, rsync://mirror.cc.vt.edu/ubuntu/",mirror.cc.vt.edu,1 Gbps,Up to date
+United States,783 Gbps,Virginia Tech,"http://mirror.cc.vt.edu/pub2/ubuntu/, ftp://mirror.cc.vt.edu/pub2/ubuntu/, rsync://mirror.cc.vt.edu/ubuntu/",mirror.cc.vt.edu,1 Gbps,Last update unknown
 United States,783 Gbps,Clarkson University,"https://mirror.clarkson.edu/ubuntu/, http://mirror.clarkson.edu/ubuntu/, rsync://mirror.clarkson.edu/ubuntu/",mirror.clarkson.edu,1 Gbps,Up to date
 United States,783 Gbps,Cogent Communications,"http://mirror.cogentco.com/pub/linux/ubuntu/, rsync://mirror.cogentco.com/ubuntu/",mirror.cogentco.com,1 Gbps,Up to date
 United States,783 Gbps,James Madison University Department of Computer Science,http://mirror.cs.jmu.edu/pub/ubuntu/,mirror.cs.jmu.edu,1 Gbps,Up to date
@@ -577,19 +577,19 @@ United States,783 Gbps,Corespace,"http://pubmirrors.dal.corespace.com/ubuntu/, f
 United States,783 Gbps,pair Networks,"http://ubuntu.mirrors.pair.com/archive/, ftp://ubuntu.mirrors.pair.com/archive/",ubuntu.mirrors.pair.com,1 Gbps,Up to date
 United States,783 Gbps,phoenixNAP Global IT Services,http://ubuntu.phoenixnap.com/ubuntu/,ubuntu.phoenixnap.com,1 Gbps,Up to date
 United States,783 Gbps,Carnegie Mellon Computer Club,"http://www.club.cc.cmu.edu/pub/ubuntu/, ftp://www.club.cc.cmu.edu/pub/ubuntu/, rsync://www.club.cc.cmu.edu/ubuntu/",www.club.cc.cmu.edu,1 Gbps,Up to date
-United States,783 Gbps,Georgia Tech. Software Library,"http://www.gtlib.gatech.edu/pub/ubuntu/, ftp://ftp.gtlib.gatech.edu/pub/ubuntu, rsync://rsync.gtlib.gatech.edu/ubuntu/","www.gtlib.gatech.edu, rsync.gtlib.gatech.edu, ftp.gtlib.gatech.edu",1 Gbps,Up to date
+United States,783 Gbps,Georgia Tech. Software Library,"http://www.gtlib.gatech.edu/pub/ubuntu/, ftp://ftp.gtlib.gatech.edu/pub/ubuntu, rsync://rsync.gtlib.gatech.edu/ubuntu/","rsync.gtlib.gatech.edu, ftp.gtlib.gatech.edu, www.gtlib.gatech.edu",1 Gbps,Up to date
 United States,783 Gbps,Duke University,http://archive.linux.duke.edu/ubuntu/,archive.linux.duke.edu,100 Mbps,Up to date
 United States,783 Gbps,University of Houston,http://babylon.cs.uh.edu/mirror-sites/ubuntu/,babylon.cs.uh.edu,100 Mbps,Up to date
 United States,783 Gbps,Laboratory for Advanced Systems Research (LARS),"https://mirror.d.umn.edu/ubuntu/, http://mirror.d.umn.edu/ubuntu/",mirror.d.umn.edu,100 Mbps,Up to date
 United States,783 Gbps,Secured Servers LLC,http://ubuntu.securedservers.com/,ubuntu.securedservers.com,100 Mbps,Up to date
-United States,783 Gbps,Indiana University,http://ftp.ussg.iu.edu/linux/ubuntu/,ftp.ussg.iu.edu,10 Mbps,Up to date
+United States,783 Gbps,Indiana University,http://ftp.ussg.iu.edu/linux/ubuntu/,ftp.ussg.iu.edu,10 Mbps,Last update unknown
 United States,783 Gbps,Virginia Commonwealth University,"http://mirror.vcu.edu/pub/gnu+linux/ubuntu/, ftp://mirror.vcu.edu/pub/gnu+linux/ubuntu/",mirror.vcu.edu,10 Mbps,Up to date
 Uruguay,300 Mbps,UDELAR-CURE,"https://ubuntu.repo.cure.edu.uy/ubuntu/, http://ubuntu.repo.cure.edu.uy/ubuntu/",ubuntu.repo.cure.edu.uy,100 Mbps,Up to date
 Uruguay,300 Mbps,Universidad de la República,http://repos.interior.edu.uy/ubuntu/,repos.interior.edu.uy,100 Mbps,Up to date
 Uruguay,300 Mbps,Universidad de la República,https://repos.interior.edu.uy/ubuntu/,repos.interior.edu.uy,100 Mbps,Up to date
 Viet Nam,29 Gbps,AZVPS,"https://mirror.azvps.vn/ubuntu/, http://mirror.azvps.vn/ubuntu/",mirror.azvps.vn,10 Gbps,Up to date
 Viet Nam,29 Gbps,VPSTTT Group,"https://ubuntu.vpsttt.com/ubuntu/, http://ubuntu.vpsttt.com/ubuntu/",ubuntu.vpsttt.com,10 Gbps,Up to date
-Viet Nam,29 Gbps,E-Data Technology,http://opensource.xtdv.net/ubuntu/,opensource.xtdv.net,1 Gbps,Up to date
+Viet Nam,29 Gbps,E-Data Technology,http://opensource.xtdv.net/ubuntu/,opensource.xtdv.net,1 Gbps,Last update unknown
 Viet Nam,29 Gbps,BizFly Cloud,http://mirror.bizflycloud.vn/ubuntu/,mirror.bizflycloud.vn,1 Gbps,Up to date
 Viet Nam,29 Gbps,clearsky.vn,"https://mirror.clearsky.vn/ubuntu/, http://mirror.clearsky.vn/ubuntu/",mirror.clearsky.vn,1 Gbps,Up to date
 Viet Nam,29 Gbps,Vietnix,http://mirror.vietnix.vn/ubuntu/,mirror.vietnix.vn,1 Gbps,Up to date
