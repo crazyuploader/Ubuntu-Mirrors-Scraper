@@ -30,7 +30,7 @@ Brazil,43 Gbps,Universidade Estadual de Ponta Grossa,"https://mirror.uepg.br/ubu
 Brazil,43 Gbps,C3SL/UFPR,"http://ubuntu.c3sl.ufpr.br/releases/, ftp://ubuntu.c3sl.ufpr.br/releases/, rsync://ubuntu.c3sl.ufpr.br/releases/",ubuntu.c3sl.ufpr.br,10 Gbps,N/A
 Brazil,43 Gbps,Prefeitura Municipal de Campo Largo,https://deb.campolargo.pr.gov.br/ubuntu/releases/,deb.campolargo.pr.gov.br,1 Gbps,N/A
 Brazil,43 Gbps,Univassouras,"https://ubuntu.univassouras.edu.br/releases/, http://ubuntu.univassouras.edu.br/releases/",ubuntu.univassouras.edu.br,1 Gbps,N/A
-Brazil,43 Gbps,LAS-IC-Unicamp,"http://www.las.ic.unicamp.br/pub/ubuntu-releases/, ftp://ftp.las.ic.unicamp.br/pub/ubuntu-releases/, rsync://rsync.las.ic.unicamp.br/ubuntu-releases/","ftp.las.ic.unicamp.br, rsync.las.ic.unicamp.br, www.las.ic.unicamp.br",1 Gbps,N/A
+Brazil,43 Gbps,LAS-IC-Unicamp,"http://www.las.ic.unicamp.br/pub/ubuntu-releases/, ftp://ftp.las.ic.unicamp.br/pub/ubuntu-releases/, rsync://rsync.las.ic.unicamp.br/ubuntu-releases/","rsync.las.ic.unicamp.br, www.las.ic.unicamp.br, ftp.las.ic.unicamp.br",1 Gbps,N/A
 Bulgaria,82 Gbps,Telepoint.bg,"https://mirror.telepoint.bg/ubuntu-releases/, http://mirror.telepoint.bg/ubuntu-releases/, ftp://mirror.telepoint.bg/ubuntu-releases/, rsync://mirror.telepoint.bg/ubuntu-releases/",mirror.telepoint.bg,20 Gbps,N/A
 Bulgaria,82 Gbps,Neterra LTD,"https://mirrors.neterra.net/ubuntu/releases/, http://mirrors.neterra.net/ubuntu/releases/, ftp://mirrors.neterra.net/ubuntu/releases/, rsync://mirrors.neterra.net/ubuntu/releases/",mirrors.neterra.net,20 Gbps,N/A
 Bulgaria,82 Gbps,Netix Ltd.,"https://mirrors.netix.net/ubuntu/releases/, http://mirrors.netix.net/ubuntu/releases/, ftp://mirrors.netix.net/ubuntu/releases/, rsync://mirrors.netix.net/ubuntu/releases/",mirrors.netix.net,20 Gbps,N/A
@@ -52,7 +52,7 @@ Canada,153 Gbps,Quantum,"https://mirror.quantum5.ca/ubuntu-releases/, http://mir
 Canada,153 Gbps,Muzzy,"http://mirrors-ca.muzzy.us/ubuntu-release/, ftp://mirrors-ca.muzzy.us/ubuntu-release/",mirrors-ca.muzzy.us,1 Gbps,N/A
 Canada,153 Gbps,Rafał Rzeczkowski,"http://releases.ubuntu.mirror.rafal.ca/, ftp://releases.ubuntu.mirror.rafal.ca/releases/, rsync://releases.ubuntu.mirror.rafal.ca/releases/",releases.ubuntu.mirror.rafal.ca,1 Gbps,N/A
 Chile,11 Gbps,Hostednode SpA,"https://mirror.hnd.cl/ubuntu-releases/, http://mirror.hnd.cl/ubuntu-releases/, rsync://mirror.hnd.cl/ubuntu-releases/",mirror.hnd.cl,10 Gbps,N/A
-Chile,11 Gbps,TECNOERA,"http://cl.releases.ubuntu.com/, ftp://ftp.tecnoera.com/ubuntu-releases/, rsync://ftp.tecnoera.com/ubuntu-releases/","cl.releases.ubuntu.com, ftp.tecnoera.com",1 Gbps,N/A
+Chile,11 Gbps,TECNOERA,"http://cl.releases.ubuntu.com/, ftp://ftp.tecnoera.com/ubuntu-releases/, rsync://ftp.tecnoera.com/ubuntu-releases/","ftp.tecnoera.com, cl.releases.ubuntu.com",1 Gbps,N/A
 China,57 Gbps,Qilu Univertity of Technology,"https://mirrors.qlu.edu.cn/ubuntu-releases/, http://mirrors.qlu.edu.cn/ubuntu-releases/, rsync://mirrors.qlu.edu.cn/ubuntu-releases/",mirrors.qlu.edu.cn,20 Gbps,N/A
 China,57 Gbps,"eScience Center, Nanjing University","https://mirror.nju.edu.cn/ubuntu-releases/, http://mirror.nju.edu.cn/ubuntu-releases/, rsync://mirror.nju.edu.cn/ubuntu-releases/",mirror.nju.edu.cn,10 Gbps,N/A
 China,57 Gbps,Nanyang Institute of Technology,"https://mirror.nyist.edu.cn/ubuntu-releases/, http://mirror.nyist.edu.cn/ubuntu-releases/, rsync://mirror.nyist.edu.cn/ubuntu-releases/",mirror.nyist.edu.cn,10 Gbps,N/A
@@ -84,7 +84,7 @@ Ecuador,1 Gbps,NodoVIP,https://mirror.linux.ec/ubuntu-releases/,mirror.linux.ec,
 Ecuador,1 Gbps,Consorcio Ecuatoriano para Desarrollo de Internet Avanzado - CEDIA,"https://mirror.cedia.org.ec/ubuntu-releases/, http://mirror.cedia.org.ec/ubuntu-releases/, ftp://mirror.cedia.org.ec/ubuntu-releases/, rsync://mirror.cedia.org.ec/ubuntu-releases/",mirror.cedia.org.ec,100 Mbps,N/A
 Ecuador,1 Gbps,Universidad Estatal de Bolivar,http://mirror.ueb.edu.ec/ubuntu-releases/,mirror.ueb.edu.ec,100 Mbps,N/A
 Estonia,10 Gbps,xTom,"https://mirrors.xtom.ee/ubuntu-releases/, http://mirrors.xtom.ee/ubuntu-releases/, rsync://mirrors.xtom.ee/ubuntu-releases/",mirrors.xtom.ee,10 Gbps,N/A
-Finland,32 Gbps,CSC / Funet,"https://www.nic.funet.fi/pub/mirrors/releases.ubuntu.com/, http://www.nic.funet.fi/pub/mirrors/releases.ubuntu.com/, ftp://ftp.funet.fi/pub/mirrors/releases.ubuntu.com/, rsync://rsync.nic.funet.fi/ftp/pub/mirrors/releases.ubuntu.com/","www.nic.funet.fi, rsync.nic.funet.fi, ftp.funet.fi",20 Gbps,N/A
+Finland,32 Gbps,CSC / Funet,"https://www.nic.funet.fi/pub/mirrors/releases.ubuntu.com/, http://www.nic.funet.fi/pub/mirrors/releases.ubuntu.com/, ftp://ftp.funet.fi/pub/mirrors/releases.ubuntu.com/, rsync://rsync.nic.funet.fi/ftp/pub/mirrors/releases.ubuntu.com/","rsync.nic.funet.fi, ftp.funet.fi, www.nic.funet.fi",20 Gbps,N/A
 Finland,32 Gbps,Mirror.5i.fi-release,"https://mirror.5i.fi/ubuntu-releases/, http://mirror.5i.fi/ubuntu-releases/, rsync://mirror.5i.fi/ubuntu-releases/",mirror.5i.fi,10 Gbps,N/A
 Finland,32 Gbps,Download.org - The Software Archive,"https://mirror.download.org/ubuntu-releases/, http://mirror.download.org/ubuntu-releases/, rsync://mirror.download.org/ubuntu-releases/",mirror.download.org,1 Gbps,N/A
 Finland,32 Gbps,Ubuntu-TW / OSSPlanet,"https://mirror.fi.ossplanet.net/ubuntu-releases/, http://mirror.fi.ossplanet.net/ubuntu-releases/, rsync://mirror.fi.ossplanet.net/ubuntu-releases/",mirror.fi.ossplanet.net,1 Gbps,N/A
@@ -192,7 +192,7 @@ Kenya,100 Mbps,KENET,"https://ubuntu.mirror.ac.ke/ubuntu-release/, http://ubuntu
 "Korea, Republic of",43 Gbps,Tefexia LC,"https://kr.mirror.tefexia.net/ubuntu-releases/, http://kr.mirror.tefexia.net/ubuntu-releases/",kr.mirror.tefexia.net,10 Gbps,N/A
 "Korea, Republic of",43 Gbps,ROKFOSS PROJECT - CD,"https://mirror.krfoss.org/ubuntu-releases/, http://mirror.krfoss.org/ubuntu-releases/",mirror.krfoss.org,10 Gbps,N/A
 "Korea, Republic of",43 Gbps,Kakao Corp.,"https://mirror.kakao.com/ubuntu-releases/, http://mirror.kakao.com/ubuntu-releases/",mirror.kakao.com,2 Gbps,N/A
-"Korea, Republic of",43 Gbps,TextCord,"https://mirror.textcord.xyz/ubuntu-releases/, http://mirror.textcord.xyz/ubuntu-releases/, ftp://ftp.textcord.xyz/ubuntu-releases/, rsync://rsync.textcord.xyz/ubuntu-releases/","mirror.textcord.xyz, rsync.textcord.xyz, ftp.textcord.xyz",2 Gbps,N/A
+"Korea, Republic of",43 Gbps,TextCord,"https://mirror.textcord.xyz/ubuntu-releases/, http://mirror.textcord.xyz/ubuntu-releases/, ftp://ftp.textcord.xyz/ubuntu-releases/, rsync://rsync.textcord.xyz/ubuntu-releases/","mirror.textcord.xyz, ftp.textcord.xyz, rsync.textcord.xyz",2 Gbps,N/A
 "Korea, Republic of",43 Gbps,zzuniMirror,"https://mirror.zzunipark.com/ubuntu-releases/, http://mirror.zzunipark.com/ubuntu-releases/, rsync://mirror.zzunipark.com/ubuntu-releases/",mirror.zzunipark.com,2 Gbps,N/A
 "Korea, Republic of",43 Gbps,Daon Mirror,"https://mirror.koreapixel.kr/ubuntu-releases/, http://mirror.koreapixel.kr/ubuntu-releases/, rsync://mirror.koreapixel.kr/ubuntu-releases/",mirror.koreapixel.kr,1 Gbps,N/A
 "Korea, Republic of",43 Gbps,mizuki.guru,"https://file.mizuki.guru/ubuntu-releases/, http://file.mizuki.guru/ubuntu-releases/",file.mizuki.guru,1 Gbps,N/A
@@ -206,7 +206,7 @@ Latvia,11 Gbps,koyanet.lv,"https://ubuntu.koyanet.lv/releases/, http://ubuntu.ko
 Lithuania,12 Gbps,Bacloud UAB,"https://mirror.bacloud.com/ubuntu-mirror/releases/, http://mirror.bacloud.com/ubuntu-mirror/releases/, rsync://mirror.bacloud.com/ubuntu-mirror/releases/",mirror.bacloud.com,10 Gbps,N/A
 Lithuania,12 Gbps,Interneto Vizija,"https://ubuntu-release.mirror.serveriai.lt/, http://ubuntu-release.mirror.serveriai.lt/",ubuntu-release.mirror.serveriai.lt,1 Gbps,N/A
 Lithuania,12 Gbps,Vilnius University,"http://ubuntu.mirror.vu.lt/releases/, ftp://ubuntu.mirror.vu.lt/releases/, rsync://ubuntu.mirror.vu.lt/releases/",ubuntu.mirror.vu.lt,1 Gbps,N/A
-Luxembourg,1 Gbps,root S.A.,"http://ubuntu.mirror.root.lu/ubuntu-releases/, ftp://mirror.root.lu/ubuntu/ubuntu-releases/, rsync://mirror.root.lu/Ubuntu/ubuntu-releases/","mirror.root.lu, ubuntu.mirror.root.lu",1 Gbps,N/A
+Luxembourg,1 Gbps,root S.A.,"http://ubuntu.mirror.root.lu/ubuntu-releases/, ftp://mirror.root.lu/ubuntu/ubuntu-releases/, rsync://mirror.root.lu/Ubuntu/ubuntu-releases/","ubuntu.mirror.root.lu, mirror.root.lu",1 Gbps,N/A
 "Macedonia, Republic of",11 Gbps,one.Vip,"http://mirror.onevip.mk/ubuntureleases/, rsync://mirror.onevip.mk/ubuntureleases/",mirror.onevip.mk,10 Gbps,N/A
 "Macedonia, Republic of",11 Gbps,Macedonian Telecom,"https://mirror.t-home.mk/ubuntu-releases/, http://mirror.t-home.mk/ubuntu-releases/",mirror.t-home.mk,1 Gbps,N/A
 Malaysia,3 Gbps,GB Network Solutions,"https://mirrors.gbnetwork.com/ubuntu-releases/, http://mirrors.gbnetwork.com/ubuntu-releases/, rsync://mirrors.gbnetwork.com/ubuntu-releases/",mirrors.gbnetwork.com,1 Gbps,N/A
@@ -242,7 +242,7 @@ New Caledonia,6 Gbps,Nautile,"http://releases.ubuntu.nautile.nc/, rsync://rsync.
 New Zealand,30 Gbps,Free Software Mirror Group (FSMG),"https://mirror.fsmg.org.nz/ubuntu-releases/, http://mirror.fsmg.org.nz/ubuntu-releases/, rsync://mirror.fsmg.org.nz/ubuntu-releases/",mirror.fsmg.org.nz,20 Gbps,N/A
 New Zealand,30 Gbps,2degrees,"https://mirror.2degrees.nz/ubuntu-releases/, http://mirror.2degrees.nz/ubuntu-releases/, rsync://mirror.2degrees.nz/ubuntu-releases/",mirror.2degrees.nz,10 Gbps,N/A
 Norway,32 Gbps,Blix Solutions AS,"http://no.mirrors.blix.com/ubuntu-releases/, rsync://no.mirrors.blix.com/ubuntu-releases/",no.mirrors.blix.com,10 Gbps,N/A
-Norway,32 Gbps,"The Student Society in Trondhjem, Norway","http://no.releases.ubuntu.com/, rsync://no.archive.ubuntu.com/ubuntu-releases/","no.archive.ubuntu.com, no.releases.ubuntu.com",10 Gbps,N/A
+Norway,32 Gbps,"The Student Society in Trondhjem, Norway","http://no.releases.ubuntu.com/, rsync://no.archive.ubuntu.com/ubuntu-releases/","no.releases.ubuntu.com, no.archive.ubuntu.com",10 Gbps,N/A
 Norway,32 Gbps,Institute of Marine Research,"https://ubuntu.hi.no/releases/, http://ubuntu.hi.no/releases/, rsync://ubuntu.hi.no/ubuntu-releases/",ubuntu.hi.no,10 Gbps,N/A
 Norway,32 Gbps,UNINETT/University of Oslo,"http://ftp.uninett.no/linux/ubuntu-iso/, ftp://ftp.uninett.no/linux/ubuntu-iso/, rsync://ftp.uninett.no/ubuntu-iso/",ftp.uninett.no,1 Gbps,N/A
 Norway,32 Gbps,University of Bergen,"http://ubuntu.uib.no/releases/, ftp://ubuntu.uib.no/pub/Linux/Distributions/ubuntu/releases/, rsync://ubuntu.uib.no/ubuntu-releases/",ubuntu.uib.no,1 Gbps,N/A
@@ -258,7 +258,7 @@ Romania,49 Gbps,efectRO,"https://mirror.efect.ro/ubuntu/releases/, http://mirror
 Romania,49 Gbps,M247 Europe,"http://mirrors.m247.ro/ubuntu-releases/, rsync://mirrors.m247.ro/ubuntu-releases/",mirrors.m247.ro,10 Gbps,N/A
 Romania,49 Gbps,NAV Communications,"https://mirrors.nav.ro/ubuntu-releases/, http://mirrors.nav.ro/ubuntu-releases/, ftp://mirrors.nav.ro/ubuntu-releases/, rsync://mirrors.nav.ro/ubuntu-releases/",mirrors.nav.ro,10 Gbps,N/A
 Romania,49 Gbps,NXTHOST.COM,"https://mirrors.nxthost.com/ubuntu-releases/, http://mirrors.nxthost.com/ubuntu-releases/, rsync://mirrors.nxthost.com/ubuntu-releases/",mirrors.nxthost.com,10 Gbps,N/A
-Romania,49 Gbps,RCS&RDS,"http://ubuntu.mirrors.linux.ro/releases/, ftp://ftp.linux.ro/ubuntu/releases/, rsync://ubuntu.mirror.linux.ro/ubuntu-releases/","ubuntu.mirrors.linux.ro, ubuntu.mirror.linux.ro, ftp.linux.ro",4 Gbps,N/A
+Romania,49 Gbps,RCS&RDS,"http://ubuntu.mirrors.linux.ro/releases/, ftp://ftp.linux.ro/ubuntu/releases/, rsync://ubuntu.mirror.linux.ro/ubuntu-releases/","ftp.linux.ro, ubuntu.mirrors.linux.ro, ubuntu.mirror.linux.ro",4 Gbps,N/A
 Romania,49 Gbps,Cyber_Folks,"https://mirror.flo.c-f.ro/ubuntu-releases/, http://mirror.flo.c-f.ro/ubuntu-releases/",mirror.flo.c-f.ro,1 Gbps,N/A
 Romania,49 Gbps,Chroot,"https://mirrors.chroot.ro/ubuntu-releases/, http://mirrors.chroot.ro/ubuntu-releases/, ftp://mirrors.chroot.ro/ubuntu-releases/",mirrors.chroot.ro,1 Gbps,N/A
 Romania,49 Gbps,Hostico,"https://mirrors.hostico.ro/ubuntu/releases/, http://mirrors.hostico.ro/ubuntu/releases/",mirrors.hostico.ro,1 Gbps,N/A
@@ -286,7 +286,7 @@ Slovakia,11 Gbps,Rainside,"http://tux.rainside.sk/ubuntu-releases/, ftp://tux.ra
 Slovenia,100 Mbps,Arnes,"https://ftp.arnes.si/pub/mirrors/ubuntu-cdimage/, http://ftp.arnes.si/pub/mirrors/ubuntu-cdimage/, ftp://ftp.arnes.si/mirrors/ubuntu-cdimage/, rsync://ftp.arnes.si/releases/",ftp.arnes.si,100 Mbps,N/A
 South Africa,4 Gbps,HOSTAFRICA,http://mirror.hostafrica.co.za/ubuntu-releases/,mirror.hostafrica.co.za,1 Gbps,N/A
 South Africa,4 Gbps,South African Mirror Project,"https://ubuntu-releases.mirror.net.za/, http://ubuntu-releases.mirror.net.za/",ubuntu-releases.mirror.net.za,1 Gbps,N/A
-South Africa,4 Gbps,Telkom SAIX,"http://ubuntu.saix.net/ubuntu-releases/, ftp://ftp.saix.net/pub/linux/distributions/Ubuntu/ubuntu-releases/","ftp.saix.net, ubuntu.saix.net",1 Gbps,N/A
+South Africa,4 Gbps,Telkom SAIX,"http://ubuntu.saix.net/ubuntu-releases/, ftp://ftp.saix.net/pub/linux/distributions/Ubuntu/ubuntu-releases/","ubuntu.saix.net, ftp.saix.net",1 Gbps,N/A
 South Africa,4 Gbps,Internet Solutions,"http://ubuntuarchive.is.co.za/cdimage/releases/, ftp://ubuntuarchive.is.co.za/cdimage/releases/",ubuntuarchive.is.co.za,1 Gbps,N/A
 Spain,30 Gbps,RedIRIS,"http://ftp.rediris.es/sites/releases.ubuntu.com/, ftp://ftp.rediris.es/sites/releases.ubuntu.com/, rsync://rsync.rediris.es/sites/releases.ubuntu.com/","rsync.rediris.es, ftp.rediris.es",10 Gbps,N/A
 Spain,30 Gbps,Raiola Networks,"http://mirror.raiolanetworks.com/ubuntu-releases/, rsync://mirror.raiolanetworks.com/ubuntu-releases/",mirror.raiolanetworks.com,10 Gbps,N/A
@@ -324,21 +324,22 @@ Thailand,201 Gbps,TOT Internet Data Center,"http://mirror1.totbb.net/ubuntu-rele
 Thailand,201 Gbps,Prince of Songkla University,"https://mirrors.psu.ac.th/ubuntu-releases/, http://mirrors.psu.ac.th/ubuntu-releases/",mirrors.psu.ac.th,10 Gbps,N/A
 Thailand,201 Gbps,"School of Information Technology, KMUTT","https://ubuntu-releases.sit.kmutt.ac.th/, http://ubuntu-releases.sit.kmutt.ac.th/",ubuntu-releases.sit.kmutt.ac.th,10 Gbps,N/A
 Thailand,201 Gbps,thaidns.co.th,http://mirror.thaidns.co.th/ubuntu-releases/,mirror.thaidns.co.th,1 Gbps,N/A
-Turkey,93 Gbps,NETLEN,"https://mirror.netlen.com.tr/ubuntu-releases/, http://mirror.netlen.com.tr/ubuntu-releases/, rsync://mirror.netlen.com.tr/ubuntu-releases/",mirror.netlen.com.tr,20 Gbps,N/A
-Turkey,93 Gbps,PremierDC VeriMerkezi,"https://mirror.premierdc.com.tr/ubuntu-releases/, http://mirror.premierdc.com.tr/ubuntu-releases/",mirror.premierdc.com.tr,20 Gbps,N/A
-Turkey,93 Gbps,Linux Kullanıcıları Derneği,"https://ftp.linux.org.tr/ubuntu-releases/, http://ftp.linux.org.tr/ubuntu-releases/, ftp://ftp.linux.org.tr/ubuntu-releases/, rsync://ftp.linux.org.tr/ubuntu-releases/",ftp.linux.org.tr,10 Gbps,N/A
-Turkey,93 Gbps,ULAKBIM,"https://ftp.ulak.net.tr/ubuntu-releases/, http://ftp.ulak.net.tr/ubuntu-releases/, ftp://ftp.ulak.net.tr/ubuntu-releases/, rsync://ftp.ulak.net.tr/ubuntu-releases/",ftp.ulak.net.tr,10 Gbps,N/A
-Turkey,93 Gbps,ALASTYR,"https://mirror.alastyr.com/ubuntu/ubuntu-releases/, http://mirror.alastyr.com/ubuntu/ubuntu-releases/, rsync://mirror.alastyr.com/ubuntu/ubuntu-releases/",mirror.alastyr.com,10 Gbps,N/A
-Turkey,93 Gbps,Verinomi,"https://mirror.verinomi.com/ubuntu/ubuntu-releases/, http://mirror.verinomi.com/ubuntu/ubuntu-releases/, rsync://mirror.verinomi.com/ubuntu/ubuntu-releases/",mirror.verinomi.com,10 Gbps,N/A
-Turkey,93 Gbps,UPCELL ANKARA DATACENTER,"https://mirror.veritescil.com.tr/ubuntu-releases/, http://mirror.veritescil.com.tr/ubuntu-releases/, rsync://mirror.veritescil.com.tr/ubuntu-releases/",mirror.veritescil.com.tr,10 Gbps,N/A
-Turkey,93 Gbps,Domainhizmetleri.com,"https://mirror.domainhizmetleri.com/ubuntu-releases/, http://mirror.domainhizmetleri.com/ubuntu-releases/",mirror.domainhizmetleri.com,2 Gbps,N/A
-Turkey,93 Gbps,HostTurka,"https://mirror.hostingturka.com/ubuntu-releases/, http://mirror.hostingturka.com/ubuntu-releases/",mirror.hostingturka.com,1 Gbps,N/A
+Turkey,94 Gbps,NETLEN,"https://mirror.netlen.com.tr/ubuntu-releases/, http://mirror.netlen.com.tr/ubuntu-releases/, rsync://mirror.netlen.com.tr/ubuntu-releases/",mirror.netlen.com.tr,20 Gbps,N/A
+Turkey,94 Gbps,PremierDC VeriMerkezi,"https://mirror.premierdc.com.tr/ubuntu-releases/, http://mirror.premierdc.com.tr/ubuntu-releases/",mirror.premierdc.com.tr,20 Gbps,N/A
+Turkey,94 Gbps,Linux Kullanıcıları Derneği,"https://ftp.linux.org.tr/ubuntu-releases/, http://ftp.linux.org.tr/ubuntu-releases/, ftp://ftp.linux.org.tr/ubuntu-releases/, rsync://ftp.linux.org.tr/ubuntu-releases/",ftp.linux.org.tr,10 Gbps,N/A
+Turkey,94 Gbps,ULAKBIM,"https://ftp.ulak.net.tr/ubuntu-releases/, http://ftp.ulak.net.tr/ubuntu-releases/, ftp://ftp.ulak.net.tr/ubuntu-releases/, rsync://ftp.ulak.net.tr/ubuntu-releases/",ftp.ulak.net.tr,10 Gbps,N/A
+Turkey,94 Gbps,ALASTYR,"https://mirror.alastyr.com/ubuntu/ubuntu-releases/, http://mirror.alastyr.com/ubuntu/ubuntu-releases/, rsync://mirror.alastyr.com/ubuntu/ubuntu-releases/",mirror.alastyr.com,10 Gbps,N/A
+Turkey,94 Gbps,Verinomi,"https://mirror.verinomi.com/ubuntu/ubuntu-releases/, http://mirror.verinomi.com/ubuntu/ubuntu-releases/, rsync://mirror.verinomi.com/ubuntu/ubuntu-releases/",mirror.verinomi.com,10 Gbps,N/A
+Turkey,94 Gbps,UPCELL ANKARA DATACENTER,"https://mirror.veritescil.com.tr/ubuntu-releases/, http://mirror.veritescil.com.tr/ubuntu-releases/, rsync://mirror.veritescil.com.tr/ubuntu-releases/",mirror.veritescil.com.tr,10 Gbps,N/A
+Turkey,94 Gbps,Domainhizmetleri.com,"https://mirror.domainhizmetleri.com/ubuntu-releases/, http://mirror.domainhizmetleri.com/ubuntu-releases/",mirror.domainhizmetleri.com,2 Gbps,N/A
+Turkey,94 Gbps,HostTurka,"https://mirror.hostingturka.com/ubuntu-releases/, http://mirror.hostingturka.com/ubuntu-releases/",mirror.hostingturka.com,1 Gbps,N/A
+Turkey,94 Gbps,Rabisu,"https://mirror.rabisu.com/ubuntu/ubuntu-releases/, http://mirror.rabisu.com/ubuntu/ubuntu-releases/",mirror.rabisu.com,1 Gbps,N/A
 Ukraine,32 Gbps,Hostiko,"https://mirror.hostiko.network/ubuntu-releases/, http://mirror.hostiko.network/ubuntu-releases/",mirror.hostiko.network,20 Gbps,N/A
 Ukraine,32 Gbps,Volia Broadband,"https://ubuntu.volia.net/ubuntu-releases/, http://ubuntu.volia.net/ubuntu-releases/, ftp://ubuntu.volia.net/ubuntu-releases/, rsync://ubuntu.volia.net/releases/",ubuntu.volia.net,10 Gbps,N/A
 Ukraine,32 Gbps,Distrohub,"https://distrohub.kyiv.ua/ubuntucd/, http://distrohub.kyiv.ua/ubuntucd/, rsync://distrohub.kyiv.ua/ubuntucd/",distrohub.kyiv.ua,1 Gbps,N/A
 Ukraine,32 Gbps,NetForce Ukraine LLC,"https://ubuntu.netforce.hosting/ubuntu-releases/, http://ubuntu.netforce.hosting/ubuntu-releases/, ftp://ubuntu.netforce.hosting/ubuntu-releases/, rsync://ubuntu.netforce.hosting/ubuntu-releases/",ubuntu.netforce.hosting,1 Gbps,N/A
 United Arab Emirates,10 Gbps,Root License,"https://ae.releases.ubuntu.com/, http://ae.releases.ubuntu.com/",ae.releases.ubuntu.com,10 Gbps,N/A
-United Kingdom,120 Gbps,Canonical Ltd.,"https://releases.ubuntu.com/, http://releases.ubuntu.com/, ftp://ftp.releases.ubuntu.com/releases/, rsync://rsync.releases.ubuntu.com/ubuntu-releases/","releases.ubuntu.com, rsync.releases.ubuntu.com, ftp.releases.ubuntu.com",20 Gbps,N/A
+United Kingdom,120 Gbps,Canonical Ltd.,"https://releases.ubuntu.com/, http://releases.ubuntu.com/, ftp://ftp.releases.ubuntu.com/releases/, rsync://rsync.releases.ubuntu.com/ubuntu-releases/","ftp.releases.ubuntu.com, releases.ubuntu.com, rsync.releases.ubuntu.com",20 Gbps,N/A
 United Kingdom,120 Gbps,Sky ISP UK,"http://a.mirror.uk.isp.sky/releases.ubuntu.org/releases/, rsync://a.mirror.uk.isp.sky/releases.ubuntu.org/releases/",a.mirror.uk.isp.sky,10 Gbps,N/A
 United Kingdom,120 Gbps,Fremont Cabal Internet Exchange,"https://ask4.mm.fcix.net/ubuntu-releases/, http://ask4.mm.fcix.net/ubuntu-releases/, rsync://ask4.mm.fcix.net/ubuntu-releases/",ask4.mm.fcix.net,10 Gbps,N/A
 United Kingdom,120 Gbps,Sky ISP UK,"http://b.mirror.uk.isp.sky/releases.ubuntu.org/releases/, rsync://b.mirror.uk.isp.sky/releases.ubuntu.org/releases/",b.mirror.uk.isp.sky,10 Gbps,N/A
@@ -436,7 +437,7 @@ United States,608 Gbps,Fremont Cabal Internet Exchange,"https://ryamer.mm.fcix.n
 United States,608 Gbps,Conflux Technologies LLC,"http://ubuntu-releases.confluxtech.com/releases/, rsync://ubuntu-releases.confluxtech.com/ubuntu-releases/",ubuntu-releases.confluxtech.com,1 Gbps,N/A
 United States,608 Gbps,pair Networks,"http://ubuntu.mirrors.pair.com/releases/, ftp://ubuntu.mirrors.pair.com/releases/",ubuntu.mirrors.pair.com,1 Gbps,N/A
 United States,608 Gbps,Fremont Cabal Internet Exchange,"https://veronanetworks.mm.fcix.net/ubuntu-releases/, http://veronanetworks.mm.fcix.net/ubuntu-releases/, rsync://veronanetworks.mm.fcix.net/ubuntu-releases/",veronanetworks.mm.fcix.net,1 Gbps,N/A
-United States,608 Gbps,Georgia Tech. Software Library,"http://www.gtlib.gatech.edu/pub/ubuntu-releases/, ftp://ftp.gtlib.gatech.edu/pub/ubuntu-releases/, rsync://rsync.gtlib.gatech.edu/ubuntu-releases/","ftp.gtlib.gatech.edu, rsync.gtlib.gatech.edu, www.gtlib.gatech.edu",1 Gbps,N/A
+United States,608 Gbps,Georgia Tech. Software Library,"http://www.gtlib.gatech.edu/pub/ubuntu-releases/, ftp://ftp.gtlib.gatech.edu/pub/ubuntu-releases/, rsync://rsync.gtlib.gatech.edu/ubuntu-releases/","ftp.gtlib.gatech.edu, www.gtlib.gatech.edu, rsync.gtlib.gatech.edu",1 Gbps,N/A
 United States,608 Gbps,Michigan Tech Linux Users Group,"http://lug.mtu.edu/ubuntu-releases/, ftp://lug.mtu.edu/ubuntu-releases/, rsync://lug.mtu.edu/ubuntu-releases/",lug.mtu.edu,100 Mbps,N/A
 United States,608 Gbps,Ftp.ussg.iu.edu,"https://ftp.ussg.iu.edu/linux/ubuntu-releases/, http://ftp.ussg.iu.edu/linux/ubuntu-releases/",ftp.ussg.iu.edu,10 Mbps,N/A
 United States,608 Gbps,"CERIAS, Purdue University","http://osmirrors.cerias.purdue.edu/pub/ubuntu-releases/, ftp://osmirrors.cerias.purdue.edu/pub/ubuntu-releases/",osmirrors.cerias.purdue.edu,10 Mbps,N/A

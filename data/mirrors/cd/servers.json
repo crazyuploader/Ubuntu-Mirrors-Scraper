@@ -460,9 +460,9 @@
                 "rsync://rsync.las.ic.unicamp.br/ubuntu-releases/"
             ],
             "hostnames": [
-                "ftp.las.ic.unicamp.br",
                 "rsync.las.ic.unicamp.br",
-                "www.las.ic.unicamp.br"
+                "www.las.ic.unicamp.br",
+                "ftp.las.ic.unicamp.br"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -788,8 +788,8 @@
                 "rsync://ftp.tecnoera.com/ubuntu-releases/"
             ],
             "hostnames": [
-                "cl.releases.ubuntu.com",
-                "ftp.tecnoera.com"
+                "ftp.tecnoera.com",
+                "cl.releases.ubuntu.com"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -1255,9 +1255,9 @@
                 "rsync://rsync.nic.funet.fi/ftp/pub/mirrors/releases.ubuntu.com/"
             ],
             "hostnames": [
-                "www.nic.funet.fi",
                 "rsync.nic.funet.fi",
-                "ftp.funet.fi"
+                "ftp.funet.fi",
+                "www.nic.funet.fi"
             ],
             "mirror_speed": "20 Gbps",
             "status": "N/A"
@@ -2827,8 +2827,8 @@
             ],
             "hostnames": [
                 "mirror.textcord.xyz",
-                "rsync.textcord.xyz",
-                "ftp.textcord.xyz"
+                "ftp.textcord.xyz",
+                "rsync.textcord.xyz"
             ],
             "mirror_speed": "2 Gbps",
             "status": "N/A"
@@ -3035,8 +3035,8 @@
                 "rsync://mirror.root.lu/Ubuntu/ubuntu-releases/"
             ],
             "hostnames": [
-                "mirror.root.lu",
-                "ubuntu.mirror.root.lu"
+                "ubuntu.mirror.root.lu",
+                "mirror.root.lu"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -3559,8 +3559,8 @@
                 "rsync://no.archive.ubuntu.com/ubuntu-releases/"
             ],
             "hostnames": [
-                "no.archive.ubuntu.com",
-                "no.releases.ubuntu.com"
+                "no.releases.ubuntu.com",
+                "no.archive.ubuntu.com"
             ],
             "mirror_speed": "10 Gbps",
             "status": "N/A"
@@ -3800,9 +3800,9 @@
                 "rsync://ubuntu.mirror.linux.ro/ubuntu-releases/"
             ],
             "hostnames": [
+                "ftp.linux.ro",
                 "ubuntu.mirrors.linux.ro",
-                "ubuntu.mirror.linux.ro",
-                "ftp.linux.ro"
+                "ubuntu.mirror.linux.ro"
             ],
             "mirror_speed": "4 Gbps",
             "status": "N/A"
@@ -4209,8 +4209,8 @@
                 "ftp://ftp.saix.net/pub/linux/distributions/Ubuntu/ubuntu-releases/"
             ],
             "hostnames": [
-                "ftp.saix.net",
-                "ubuntu.saix.net"
+                "ubuntu.saix.net",
+                "ftp.saix.net"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -4762,7 +4762,7 @@
         },
         {
             "country": "Turkey",
-            "country_speed": "93 Gbps",
+            "country_speed": "94 Gbps",
             "mirror_name": "NETLEN",
             "protocols": [
                 "https://mirror.netlen.com.tr/ubuntu-releases/",
@@ -4777,7 +4777,7 @@
         },
         {
             "country": "Turkey",
-            "country_speed": "93 Gbps",
+            "country_speed": "94 Gbps",
             "mirror_name": "PremierDC VeriMerkezi",
             "protocols": [
                 "https://mirror.premierdc.com.tr/ubuntu-releases/",
@@ -4791,7 +4791,7 @@
         },
         {
             "country": "Turkey",
-            "country_speed": "93 Gbps",
+            "country_speed": "94 Gbps",
             "mirror_name": "Linux Kullan\u0131c\u0131lar\u0131 Derne\u011fi",
             "protocols": [
                 "https://ftp.linux.org.tr/ubuntu-releases/",
@@ -4807,7 +4807,7 @@
         },
         {
             "country": "Turkey",
-            "country_speed": "93 Gbps",
+            "country_speed": "94 Gbps",
             "mirror_name": "ULAKBIM",
             "protocols": [
                 "https://ftp.ulak.net.tr/ubuntu-releases/",
@@ -4823,7 +4823,7 @@
         },
         {
             "country": "Turkey",
-            "country_speed": "93 Gbps",
+            "country_speed": "94 Gbps",
             "mirror_name": "ALASTYR",
             "protocols": [
                 "https://mirror.alastyr.com/ubuntu/ubuntu-releases/",
@@ -4838,7 +4838,7 @@
         },
         {
             "country": "Turkey",
-            "country_speed": "93 Gbps",
+            "country_speed": "94 Gbps",
             "mirror_name": "Verinomi",
             "protocols": [
                 "https://mirror.verinomi.com/ubuntu/ubuntu-releases/",
@@ -4853,7 +4853,7 @@
         },
         {
             "country": "Turkey",
-            "country_speed": "93 Gbps",
+            "country_speed": "94 Gbps",
             "mirror_name": "UPCELL ANKARA DATACENTER",
             "protocols": [
                 "https://mirror.veritescil.com.tr/ubuntu-releases/",
@@ -4868,7 +4868,7 @@
         },
         {
             "country": "Turkey",
-            "country_speed": "93 Gbps",
+            "country_speed": "94 Gbps",
             "mirror_name": "Domainhizmetleri.com",
             "protocols": [
                 "https://mirror.domainhizmetleri.com/ubuntu-releases/",
@@ -4882,7 +4882,7 @@
         },
         {
             "country": "Turkey",
-            "country_speed": "93 Gbps",
+            "country_speed": "94 Gbps",
             "mirror_name": "HostTurka",
             "protocols": [
                 "https://mirror.hostingturka.com/ubuntu-releases/",
@@ -4890,6 +4890,20 @@
             ],
             "hostnames": [
                 "mirror.hostingturka.com"
+            ],
+            "mirror_speed": "1 Gbps",
+            "status": "N/A"
+        },
+        {
+            "country": "Turkey",
+            "country_speed": "94 Gbps",
+            "mirror_name": "Rabisu",
+            "protocols": [
+                "https://mirror.rabisu.com/ubuntu/ubuntu-releases/",
+                "http://mirror.rabisu.com/ubuntu/ubuntu-releases/"
+            ],
+            "hostnames": [
+                "mirror.rabisu.com"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -4980,9 +4994,9 @@
                 "rsync://rsync.releases.ubuntu.com/ubuntu-releases/"
             ],
             "hostnames": [
+                "ftp.releases.ubuntu.com",
                 "releases.ubuntu.com",
-                "rsync.releases.ubuntu.com",
-                "ftp.releases.ubuntu.com"
+                "rsync.releases.ubuntu.com"
             ],
             "mirror_speed": "20 Gbps",
             "status": "N/A"
@@ -6414,8 +6428,8 @@
             ],
             "hostnames": [
                 "ftp.gtlib.gatech.edu",
-                "rsync.gtlib.gatech.edu",
-                "www.gtlib.gatech.edu"
+                "www.gtlib.gatech.edu",
+                "rsync.gtlib.gatech.edu"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -6587,6 +6601,6 @@
             "status": "N/A"
         }
     ],
-    "count": 450,
-    "last_updated": "2026-12-16T10:40:20.298255+00:00"
+    "count": 451,
+    "last_updated": "2026-12-17T03:59:59.356034+00:00"
 }
