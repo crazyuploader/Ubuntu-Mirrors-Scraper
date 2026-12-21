@@ -774,8 +774,8 @@
                 "rsync://ftp.tecnoera.com/ubuntu-releases/"
             ],
             "hostnames": [
-                "cl.releases.ubuntu.com",
-                "ftp.tecnoera.com"
+                "ftp.tecnoera.com",
+                "cl.releases.ubuntu.com"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -1241,8 +1241,8 @@
                 "rsync://rsync.nic.funet.fi/ftp/pub/mirrors/releases.ubuntu.com/"
             ],
             "hostnames": [
-                "rsync.nic.funet.fi",
                 "www.nic.funet.fi",
+                "rsync.nic.funet.fi",
                 "ftp.funet.fi"
             ],
             "mirror_speed": "20 Gbps",
@@ -1703,8 +1703,8 @@
                 "rsync://rsync.uni-bayreuth.de/ubuntu-releases/"
             ],
             "hostnames": [
-                "ftp.uni-bayreuth.de",
-                "rsync.uni-bayreuth.de"
+                "rsync.uni-bayreuth.de",
+                "ftp.uni-bayreuth.de"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -2796,9 +2796,9 @@
                 "rsync://rsync.textcord.xyz/ubuntu-releases/"
             ],
             "hostnames": [
-                "ftp.textcord.xyz",
                 "rsync.textcord.xyz",
-                "mirror.textcord.xyz"
+                "mirror.textcord.xyz",
+                "ftp.textcord.xyz"
             ],
             "mirror_speed": "2 Gbps",
             "status": "N/A"
@@ -3005,8 +3005,8 @@
                 "rsync://mirror.root.lu/Ubuntu/ubuntu-releases/"
             ],
             "hostnames": [
-                "ubuntu.mirror.root.lu",
-                "mirror.root.lu"
+                "mirror.root.lu",
+                "ubuntu.mirror.root.lu"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -3483,8 +3483,8 @@
                 "rsync://rsync.ubuntu.nautile.nc/ubuntu-releases/"
             ],
             "hostnames": [
-                "releases.ubuntu.nautile.nc",
-                "rsync.ubuntu.nautile.nc"
+                "rsync.ubuntu.nautile.nc",
+                "releases.ubuntu.nautile.nc"
             ],
             "mirror_speed": "2 Gbps",
             "status": "N/A"
@@ -3783,9 +3783,9 @@
                 "rsync://ubuntu.mirror.linux.ro/ubuntu-releases/"
             ],
             "hostnames": [
-                "ubuntu.mirror.linux.ro",
                 "ftp.linux.ro",
-                "ubuntu.mirrors.linux.ro"
+                "ubuntu.mirrors.linux.ro",
+                "ubuntu.mirror.linux.ro"
             ],
             "mirror_speed": "4 Gbps",
             "status": "N/A"
@@ -4594,8 +4594,8 @@
                 "rsync://ftp.ubuntu-tw.org/ubuntu-releases/"
             ],
             "hostnames": [
-                "ftp.ubuntu-tw.org",
-                "ftp.ubuntu-tw.net"
+                "ftp.ubuntu-tw.net",
+                "ftp.ubuntu-tw.org"
             ],
             "mirror_speed": "4 Gbps",
             "status": "N/A"
@@ -4930,8 +4930,8 @@
                 "ftp://ubuntu.mirrors.omnilance.com/ubuntu/releases/"
             ],
             "hostnames": [
-                "releases.ubuntu.mirrors.omnilance.com",
-                "ubuntu.mirrors.omnilance.com"
+                "ubuntu.mirrors.omnilance.com",
+                "releases.ubuntu.mirrors.omnilance.com"
             ],
             "mirror_speed": "2 Gbps",
             "status": "N/A"
@@ -5124,9 +5124,9 @@
                 "rsync://rsync.mirrorservice.org/releases.ubuntu.com/"
             ],
             "hostnames": [
-                "ftp.mirrorservice.org",
                 "www.mirrorservice.org",
-                "rsync.mirrorservice.org"
+                "rsync.mirrorservice.org",
+                "ftp.mirrorservice.org"
             ],
             "mirror_speed": "10 Gbps",
             "status": "N/A"
@@ -6425,9 +6425,9 @@
                 "rsync://rsync.gtlib.gatech.edu/ubuntu-releases/"
             ],
             "hostnames": [
-                "www.gtlib.gatech.edu",
                 "ftp.gtlib.gatech.edu",
-                "rsync.gtlib.gatech.edu"
+                "rsync.gtlib.gatech.edu",
+                "www.gtlib.gatech.edu"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -6600,5 +6600,5 @@
         }
     ],
     "count": 451,
-    "last_updated": "2026-12-20T02:58:15.814278+00:00"
+    "last_updated": "2026-12-21T03:19:23.981394+00:00"
 }
