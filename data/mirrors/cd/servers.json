@@ -462,9 +462,9 @@
                 "rsync://rsync.las.ic.unicamp.br/ubuntu-releases/"
             ],
             "hostnames": [
-                "rsync.las.ic.unicamp.br",
+                "ftp.las.ic.unicamp.br",
                 "www.las.ic.unicamp.br",
-                "ftp.las.ic.unicamp.br"
+                "rsync.las.ic.unicamp.br"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -613,8 +613,8 @@
                 "rsync://muug.ca/ubuntu-releases/"
             ],
             "hostnames": [
-                "ftp.muug.ca",
-                "muug.ca"
+                "muug.ca",
+                "ftp.muug.ca"
             ],
             "mirror_speed": "10 Gbps",
             "status": "N/A"
@@ -790,8 +790,8 @@
                 "rsync://ftp.tecnoera.com/ubuntu-releases/"
             ],
             "hostnames": [
-                "ftp.tecnoera.com",
-                "cl.releases.ubuntu.com"
+                "cl.releases.ubuntu.com",
+                "ftp.tecnoera.com"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -1287,8 +1287,8 @@
             ],
             "hostnames": [
                 "ftp.funet.fi",
-                "rsync.nic.funet.fi",
-                "www.nic.funet.fi"
+                "www.nic.funet.fi",
+                "rsync.nic.funet.fi"
             ],
             "mirror_speed": "20 Gbps",
             "status": "N/A"
@@ -2089,7 +2089,7 @@
         },
         {
             "country": "India",
-            "country_speed": "72 Gbps",
+            "country_speed": "62 Gbps",
             "mirror_name": "Balvinder Rawat",
             "protocols": [
                 "https://mirror.balvinder.in/ubuntu-releases/",
@@ -2103,22 +2103,7 @@
         },
         {
             "country": "India",
-            "country_speed": "72 Gbps",
-            "mirror_name": "Shrirang Kahale",
-            "protocols": [
-                "https://mirror.ajl.albony.in/ubuntu-releases/",
-                "http://mirror.ajl.albony.in/ubuntu-releases/",
-                "rsync://mirror.ajl.albony.in/ubuntu-releases/"
-            ],
-            "hostnames": [
-                "mirror.ajl.albony.in"
-            ],
-            "mirror_speed": "10 Gbps",
-            "status": "N/A"
-        },
-        {
-            "country": "India",
-            "country_speed": "72 Gbps",
+            "country_speed": "62 Gbps",
             "mirror_name": "Excell Media",
             "protocols": [
                 "https://ubuntu-releases.excellmedia.net/",
@@ -2132,7 +2117,7 @@
         },
         {
             "country": "India",
-            "country_speed": "72 Gbps",
+            "country_speed": "62 Gbps",
             "mirror_name": "Bharat Datacenter",
             "protocols": [
                 "https://mirror.bharatdatacenter.com/ubuntu-releases/",
@@ -2148,7 +2133,7 @@
         },
         {
             "country": "India",
-            "country_speed": "72 Gbps",
+            "country_speed": "62 Gbps",
             "mirror_name": "Excell Media Pvt. Ltd.",
             "protocols": [
                 "http://ubuntu.excellmedia.net/releases/"
@@ -2777,7 +2762,7 @@
         },
         {
             "country": "Korea, Republic of",
-            "country_speed": "33 Gbps",
+            "country_speed": "43 Gbps",
             "mirror_name": "KAIST FTP",
             "protocols": [
                 "https://ftp.kaist.ac.kr/ubuntu-cd/",
@@ -2793,7 +2778,7 @@
         },
         {
             "country": "Korea, Republic of",
-            "country_speed": "33 Gbps",
+            "country_speed": "43 Gbps",
             "mirror_name": "Tefexia LC",
             "protocols": [
                 "https://kr.mirror.tefexia.net/ubuntu-releases/",
@@ -2807,7 +2792,21 @@
         },
         {
             "country": "Korea, Republic of",
-            "country_speed": "33 Gbps",
+            "country_speed": "43 Gbps",
+            "mirror_name": "ROKFOSS PROJECT - CD",
+            "protocols": [
+                "https://mirrors.krfoss.org/ubuntu-releases/",
+                "http://mirrors.krfoss.org/ubuntu-releases/"
+            ],
+            "hostnames": [
+                "mirrors.krfoss.org"
+            ],
+            "mirror_speed": "10 Gbps",
+            "status": "N/A"
+        },
+        {
+            "country": "Korea, Republic of",
+            "country_speed": "43 Gbps",
             "mirror_name": "Kakao Corp.",
             "protocols": [
                 "https://mirror.kakao.com/ubuntu-releases/",
@@ -2821,7 +2820,7 @@
         },
         {
             "country": "Korea, Republic of",
-            "country_speed": "33 Gbps",
+            "country_speed": "43 Gbps",
             "mirror_name": "TextCord",
             "protocols": [
                 "https://mirror.textcord.xyz/ubuntu-releases/",
@@ -2830,16 +2829,16 @@
                 "rsync://rsync.textcord.xyz/ubuntu-releases/"
             ],
             "hostnames": [
-                "mirror.textcord.xyz",
                 "ftp.textcord.xyz",
-                "rsync.textcord.xyz"
+                "rsync.textcord.xyz",
+                "mirror.textcord.xyz"
             ],
             "mirror_speed": "2 Gbps",
             "status": "N/A"
         },
         {
             "country": "Korea, Republic of",
-            "country_speed": "33 Gbps",
+            "country_speed": "43 Gbps",
             "mirror_name": "zzuniMirror",
             "protocols": [
                 "https://mirror.zzunipark.com/ubuntu-releases/",
@@ -2854,7 +2853,7 @@
         },
         {
             "country": "Korea, Republic of",
-            "country_speed": "33 Gbps",
+            "country_speed": "43 Gbps",
             "mirror_name": "Daon Mirror",
             "protocols": [
                 "https://mirror.koreapixel.kr/ubuntu-releases/",
@@ -2869,7 +2868,7 @@
         },
         {
             "country": "Korea, Republic of",
-            "country_speed": "33 Gbps",
+            "country_speed": "43 Gbps",
             "mirror_name": "mizuki.guru",
             "protocols": [
                 "https://file.mizuki.guru/ubuntu-releases/",
@@ -2883,7 +2882,7 @@
         },
         {
             "country": "Korea, Republic of",
-            "country_speed": "33 Gbps",
+            "country_speed": "43 Gbps",
             "mirror_name": "KAIST",
             "protocols": [
                 "http://kr.archive.ubuntu.com/ubuntu-cd/",
@@ -2898,7 +2897,7 @@
         },
         {
             "country": "Korea, Republic of",
-            "country_speed": "33 Gbps",
+            "country_speed": "43 Gbps",
             "mirror_name": "LANET",
             "protocols": [
                 "https://ftp.lanet.kr/ubuntu-releases/",
@@ -2914,7 +2913,7 @@
         },
         {
             "country": "Korea, Republic of",
-            "country_speed": "33 Gbps",
+            "country_speed": "43 Gbps",
             "mirror_name": "Mahiro Network",
             "protocols": [
                 "https://mirror.mahiro.kr/ubuntu-releases/",
@@ -2928,7 +2927,7 @@
         },
         {
             "country": "Korea, Republic of",
-            "country_speed": "33 Gbps",
+            "country_speed": "43 Gbps",
             "mirror_name": "WANE MIRROR",
             "protocols": [
                 "https://mirror.wane.kr/ubuntu-releases/",
@@ -2942,7 +2941,7 @@
         },
         {
             "country": "Korea, Republic of",
-            "country_speed": "33 Gbps",
+            "country_speed": "43 Gbps",
             "mirror_name": "Wonchan Mirror - Ubuntu CD",
             "protocols": [
                 "https://mirror.wonchan.net/ubuntu-cd/",
@@ -3749,6 +3748,21 @@
             "status": "N/A"
         },
         {
+            "country": "Puerto Rico",
+            "country_speed": "10 Gbps",
+            "mirror_name": "University of Puerto Rico",
+            "protocols": [
+                "https://mirrors.upr.edu/ubuntu-releases/",
+                "http://mirrors.upr.edu/ubuntu-releases/",
+                "rsync://mirrors.upr.edu/ubuntu-releases/"
+            ],
+            "hostnames": [
+                "mirrors.upr.edu"
+            ],
+            "mirror_speed": "10 Gbps",
+            "status": "N/A"
+        },
+        {
             "country": "Romania",
             "country_speed": "49 Gbps",
             "mirror_name": "efectRO",
@@ -3818,8 +3832,8 @@
             ],
             "hostnames": [
                 "ubuntu.mirror.linux.ro",
-                "ubuntu.mirrors.linux.ro",
-                "ftp.linux.ro"
+                "ftp.linux.ro",
+                "ubuntu.mirrors.linux.ro"
             ],
             "mirror_speed": "4 Gbps",
             "status": "N/A"
@@ -4256,8 +4270,8 @@
                 "rsync://rsync.rediris.es/sites/releases.ubuntu.com/"
             ],
             "hostnames": [
-                "ftp.rediris.es",
-                "rsync.rediris.es"
+                "rsync.rediris.es",
+                "ftp.rediris.es"
             ],
             "mirror_speed": "10 Gbps",
             "status": "N/A"
@@ -4357,8 +4371,8 @@
                 "rsync://rsync.rediris.es/ftp/mirror/ubuntu-releases/"
             ],
             "hostnames": [
-                "ftp.rediris.es",
-                "rsync.rediris.es"
+                "rsync.rediris.es",
+                "ftp.rediris.es"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -4628,8 +4642,8 @@
                 "rsync://ftp.ubuntu-tw.org/ubuntu-releases/"
             ],
             "hostnames": [
-                "ftp.ubuntu-tw.net",
-                "ftp.ubuntu-tw.org"
+                "ftp.ubuntu-tw.org",
+                "ftp.ubuntu-tw.net"
             ],
             "mirror_speed": "4 Gbps",
             "status": "N/A"
@@ -5010,9 +5024,9 @@
                 "rsync://rsync.releases.ubuntu.com/ubuntu-releases/"
             ],
             "hostnames": [
-                "releases.ubuntu.com",
+                "ftp.releases.ubuntu.com",
                 "rsync.releases.ubuntu.com",
-                "ftp.releases.ubuntu.com"
+                "releases.ubuntu.com"
             ],
             "mirror_speed": "20 Gbps",
             "status": "N/A"
@@ -5142,9 +5156,9 @@
                 "rsync://rsync.mirrorservice.org/releases.ubuntu.com/"
             ],
             "hostnames": [
-                "rsync.mirrorservice.org",
                 "www.mirrorservice.org",
-                "ftp.mirrorservice.org"
+                "ftp.mirrorservice.org",
+                "rsync.mirrorservice.org"
             ],
             "mirror_speed": "10 Gbps",
             "status": "N/A"
@@ -6429,8 +6443,8 @@
             ],
             "hostnames": [
                 "www.gtlib.gatech.edu",
-                "ftp.gtlib.gatech.edu",
-                "rsync.gtlib.gatech.edu"
+                "rsync.gtlib.gatech.edu",
+                "ftp.gtlib.gatech.edu"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -6602,6 +6616,6 @@
             "status": "N/A"
         }
     ],
-    "count": 451,
-    "last_updated": "2026-12-24T04:17:32.561631+00:00"
+    "count": 452,
+    "last_updated": "2026-12-25T03:58:31.599608+00:00"
 }
