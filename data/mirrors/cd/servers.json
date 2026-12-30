@@ -476,9 +476,9 @@
                 "rsync://rsync.las.ic.unicamp.br/ubuntu-releases/"
             ],
             "hostnames": [
-                "ftp.las.ic.unicamp.br",
+                "www.las.ic.unicamp.br",
                 "rsync.las.ic.unicamp.br",
-                "www.las.ic.unicamp.br"
+                "ftp.las.ic.unicamp.br"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -1453,8 +1453,8 @@
                 "rsync://ftp.lip6.fr/Ubuntu/releases/"
             ],
             "hostnames": [
-                "ftp.lip6.fr",
-                "www-ftp.lip6.fr"
+                "www-ftp.lip6.fr",
+                "ftp.lip6.fr"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -2859,8 +2859,8 @@
             ],
             "hostnames": [
                 "mirror.textcord.xyz",
-                "rsync.textcord.xyz",
-                "ftp.textcord.xyz"
+                "ftp.textcord.xyz",
+                "rsync.textcord.xyz"
             ],
             "mirror_speed": "2 Gbps",
             "status": "N/A"
@@ -4250,8 +4250,8 @@
                 "ftp://ftp.saix.net/pub/linux/distributions/Ubuntu/ubuntu-releases/"
             ],
             "hostnames": [
-                "ubuntu.saix.net",
-                "ftp.saix.net"
+                "ftp.saix.net",
+                "ubuntu.saix.net"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -4272,7 +4272,7 @@
         },
         {
             "country": "Spain",
-            "country_speed": "30 Gbps",
+            "country_speed": "28 Gbps",
             "mirror_name": "RedIRIS",
             "protocols": [
                 "http://ftp.rediris.es/sites/releases.ubuntu.com/",
@@ -4280,15 +4280,15 @@
                 "rsync://rsync.rediris.es/sites/releases.ubuntu.com/"
             ],
             "hostnames": [
-                "ftp.rediris.es",
-                "rsync.rediris.es"
+                "rsync.rediris.es",
+                "ftp.rediris.es"
             ],
             "mirror_speed": "10 Gbps",
             "status": "N/A"
         },
         {
             "country": "Spain",
-            "country_speed": "30 Gbps",
+            "country_speed": "28 Gbps",
             "mirror_name": "Raiola Networks",
             "protocols": [
                 "http://mirror.raiolanetworks.com/ubuntu-releases/",
@@ -4302,7 +4302,7 @@
         },
         {
             "country": "Spain",
-            "country_speed": "30 Gbps",
+            "country_speed": "28 Gbps",
             "mirror_name": "Oficina de Software Libre - CIXUG",
             "protocols": [
                 "https://ftp.udc.es/ubuntu-releases/",
@@ -4316,20 +4316,7 @@
         },
         {
             "country": "Spain",
-            "country_speed": "30 Gbps",
-            "mirror_name": "Laboratorios Docentes Linux EIF - URJC (Universidad Rey Juan Carlos)",
-            "protocols": [
-                "https://labs.eif.urjc.es/mirror/ubuntu-releases/"
-            ],
-            "hostnames": [
-                "labs.eif.urjc.es"
-            ],
-            "mirror_speed": "2 Gbps",
-            "status": "N/A"
-        },
-        {
-            "country": "Spain",
-            "country_speed": "30 Gbps",
+            "country_speed": "28 Gbps",
             "mirror_name": "Caliu",
             "protocols": [
                 "https://ftp.caliu.cat/pub/distribucions/ubuntu/releases/",
@@ -4343,7 +4330,7 @@
         },
         {
             "country": "Spain",
-            "country_speed": "30 Gbps",
+            "country_speed": "28 Gbps",
             "mirror_name": "Redparra",
             "protocols": [
                 "https://mirrors.redparra.com/ubuntureleases/",
@@ -4357,7 +4344,7 @@
         },
         {
             "country": "Spain",
-            "country_speed": "30 Gbps",
+            "country_speed": "28 Gbps",
             "mirror_name": "University of Zaragoza",
             "protocols": [
                 "https://softlibre.unizar.es/ubuntu/releases/",
@@ -4372,7 +4359,7 @@
         },
         {
             "country": "Spain",
-            "country_speed": "30 Gbps",
+            "country_speed": "28 Gbps",
             "mirror_name": "RedIRIS",
             "protocols": [
                 "https://ftp.rediris.es/mirror/ubuntu-releases/",
@@ -4381,15 +4368,15 @@
                 "rsync://rsync.rediris.es/ftp/mirror/ubuntu-releases/"
             ],
             "hostnames": [
-                "ftp.rediris.es",
-                "rsync.rediris.es"
+                "rsync.rediris.es",
+                "ftp.rediris.es"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
         },
         {
             "country": "Spain",
-            "country_speed": "30 Gbps",
+            "country_speed": "28 Gbps",
             "mirror_name": "Diputacion de Pontevedra",
             "protocols": [
                 "https://ubuntu-releases.depo.gal/",
@@ -4403,7 +4390,7 @@
         },
         {
             "country": "Spain",
-            "country_speed": "30 Gbps",
+            "country_speed": "28 Gbps",
             "mirror_name": "Javinator9889",
             "protocols": [
                 "https://ubunturel.javinator9889.com/",
@@ -5047,8 +5034,8 @@
             ],
             "hostnames": [
                 "rsync.releases.ubuntu.com",
-                "ftp.releases.ubuntu.com",
-                "releases.ubuntu.com"
+                "releases.ubuntu.com",
+                "ftp.releases.ubuntu.com"
             ],
             "mirror_speed": "20 Gbps",
             "status": "N/A"
@@ -5178,9 +5165,9 @@
                 "rsync://rsync.mirrorservice.org/releases.ubuntu.com/"
             ],
             "hostnames": [
-                "ftp.mirrorservice.org",
+                "www.mirrorservice.org",
                 "rsync.mirrorservice.org",
-                "www.mirrorservice.org"
+                "ftp.mirrorservice.org"
             ],
             "mirror_speed": "10 Gbps",
             "status": "N/A"
@@ -6637,6 +6624,6 @@
             "status": "N/A"
         }
     ],
-    "count": 454,
-    "last_updated": "2026-12-29T05:24:16.095040+00:00"
+    "count": 453,
+    "last_updated": "2026-12-30T04:19:23.425863+00:00"
 }
