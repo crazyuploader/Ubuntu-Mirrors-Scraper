@@ -13,7 +13,7 @@
                 "mirror.hostarts.dz"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Argentina",
@@ -68,7 +68,7 @@
                 "ubuntu.unc.edu.ar"
             ],
             "mirror_speed": "10 Mbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Armenia",
@@ -109,7 +109,7 @@
                 "ubuntu.mirror.gnc.am"
             ],
             "mirror_speed": "2 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Australia",
@@ -273,7 +273,7 @@
                 "mirror.overthewire.com.au"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Australia",
@@ -286,7 +286,7 @@
                 "mirror.solnode.io"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Austria",
@@ -375,7 +375,7 @@
                 "ubuntu.uni-klu.ac.at"
             ],
             "mirror_speed": "100 Mbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Azerbaijan",
@@ -565,7 +565,7 @@
                 "ftp.belnet.be"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Belgium",
@@ -621,7 +621,7 @@
                 "ubuntu-mirror.bhtelecom.ba"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Botswana",
@@ -677,7 +677,7 @@
                 "ubuntu-mirror.ufes.br"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Brazil",
@@ -692,7 +692,7 @@
                 "ubuntu.c3sl.ufpr.br"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Brazil",
@@ -922,7 +922,7 @@
                 "ubuntu.linux-bg.org"
             ],
             "mirror_speed": "2 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Bulgaria",
@@ -1034,7 +1034,7 @@
                 "mirror.it.ubc.ca"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Canada",
@@ -1081,7 +1081,7 @@
                 "mirror.hep.gg"
             ],
             "mirror_speed": "4 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Canada",
@@ -1180,7 +1180,7 @@
                 "mirrors.leafwolf.net"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Canada",
@@ -1194,7 +1194,7 @@
                 "ubuntu.mirror.globo.tech"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Canada",
@@ -1222,7 +1222,7 @@
                 "mirror.hnd.cl"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Chile",
@@ -1351,7 +1351,7 @@
                 "mirror.nyist.edu.cn"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "China",
@@ -1611,7 +1611,6 @@
             "country_speed": "2 Gbps",
             "mirror_name": "Atlas Internet",
             "protocols": [
-                "https://mirrors.atlas.net.co/ubuntu/",
                 "http://mirrors.atlas.net.co/ubuntu/"
             ],
             "hostnames": [
@@ -1737,7 +1736,7 @@
                 "ucho.ignum.cz"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Denmark",
@@ -1812,7 +1811,7 @@
                 "mirror.one.com"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Denmark",
@@ -2118,7 +2117,7 @@
                 "ubuntu.univ-nantes.fr"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "France",
@@ -2178,7 +2177,7 @@
                 "ubuntu.grena.ge"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Georgia",
@@ -2252,7 +2251,7 @@
                 "mirror.netcologne.de"
             ],
             "mirror_speed": "20 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Germany",
@@ -2268,7 +2267,7 @@
                 "mirror.vsm.sh"
             ],
             "mirror_speed": "20 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Germany",
@@ -2370,7 +2369,7 @@
                 "mirror.ipb.de"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Germany",
@@ -2398,7 +2397,7 @@
                 "mirrors.xtom.de"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Germany",
@@ -2656,7 +2655,7 @@
                 "mirror.kamp.de"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Germany",
@@ -2684,7 +2683,7 @@
                 "mirror.rabisu.com"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Germany",
@@ -2728,7 +2727,7 @@
                 "mirror.united-gameserver.de"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Germany",
@@ -2882,7 +2881,7 @@
                 "mirror.as.kamatera.com"
             ],
             "mirror_speed": "100 Mbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Hungary",
@@ -3070,7 +3069,7 @@
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
             "mirror_name": "Lintasarta Cloudeka",
             "protocols": [
                 "https://cdn.repo.cloudeka.id/ubuntu/",
@@ -3084,7 +3083,7 @@
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
             "mirror_name": "Lintasarta Cloudeka",
             "protocols": [
                 "https://cdn.ubuntu.repo.cloudeka.id/ubuntu/",
@@ -3098,7 +3097,7 @@
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
             "mirror_name": "heru.id",
             "protocols": [
                 "https://mr.heru.id/ubuntu/",
@@ -3108,11 +3107,11 @@
                 "mr.heru.id"
             ],
             "mirror_speed": "20 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
             "mirror_name": "DomaiNesia",
             "protocols": [
                 "https://linux.domainesia.com/ubuntu/ubuntu-archive/",
@@ -3123,11 +3122,11 @@
                 "linux.domainesia.com"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
             "mirror_name": "PT. Awan Media Semesta",
             "protocols": [
                 "https://mirror.amscloud.co.id/ubuntu/",
@@ -3142,7 +3141,7 @@
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
             "mirror_name": "PT Herza Digital Indonesia",
             "protocols": [
                 "https://mirror.herza.id/ubuntu/",
@@ -3157,7 +3156,7 @@
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
             "mirror_name": "Nevacloud",
             "protocols": [
                 "https://mirror.nevacloud.com/ubuntu/ubuntu-archive/",
@@ -3172,7 +3171,7 @@
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
             "mirror_name": "PT Jagoan Hosting Indonesia",
             "protocols": [
                 "https://mirror.jagoanhosting.id/ubuntu/",
@@ -3186,7 +3185,23 @@
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
+            "mirror_name": "Kelompok Linux Arek Suroboyo",
+            "protocols": [
+                "https://buaya.klas.or.id/ubuntu/",
+                "http://buaya.klas.or.id/ubuntu/",
+                "ftp://buaya.klas.or.id/ubuntu/",
+                "rsync://buaya.klas.or.id/ubuntu/"
+            ],
+            "hostnames": [
+                "buaya.klas.or.id"
+            ],
+            "mirror_speed": "1 Gbps",
+            "status": "Up to date"
+        },
+        {
+            "country": "Indonesia",
+            "country_speed": "115 Gbps",
             "mirror_name": "Datautama-Net-ID",
             "protocols": [
                 "http://kartolo.sby.datautama.net.id/ubuntu/",
@@ -3200,7 +3215,7 @@
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
             "mirror_name": "Elastis.id",
             "protocols": [
                 "https://mirror-gw.elastis.id/ubuntu/",
@@ -3214,7 +3229,7 @@
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
             "mirror_name": "Citrahost",
             "protocols": [
                 "https://mirror.citrahost.com/ubuntu/",
@@ -3228,7 +3243,7 @@
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
             "mirror_name": "DewaBiz",
             "protocols": [
                 "https://mirror.dewabiz.com/ubuntu/",
@@ -3239,11 +3254,11 @@
                 "mirror.dewabiz.com"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
             "mirror_name": "PT Global Intermedia Nusantara",
             "protocols": [
                 "https://mirror.gi.co.id/ubuntu/",
@@ -3258,7 +3273,7 @@
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
             "mirror_name": "PT. Linkgo Metro Teknologi",
             "protocols": [
                 "https://mirror.hostnic.id/ubuntu/",
@@ -3272,7 +3287,7 @@
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
             "mirror_name": "Pemerintah Provinsi Papua",
             "protocols": [
                 "https://mirror.papua.go.id/ubuntu/",
@@ -3287,7 +3302,7 @@
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
             "mirror_name": "Politeknik Negeri Banyuwangi",
             "protocols": [
                 "http://mirror.poliwangi.ac.id/ubuntu/"
@@ -3300,7 +3315,7 @@
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
             "mirror_name": "Universitas Airlangga",
             "protocols": [
                 "https://mirror.unair.ac.id/ubuntu/",
@@ -3314,7 +3329,7 @@
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
             "mirror_name": "PT. Cloud Hosting Indonesia",
             "protocols": [
                 "https://mirrors.idcloudhost.com/ubuntu/",
@@ -3329,7 +3344,7 @@
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
             "mirror_name": "Universitas Gadjah Mada",
             "protocols": [
                 "http://repo.ugm.ac.id/ubuntu/",
@@ -3343,7 +3358,7 @@
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
             "mirror_name": "Universitas Syiah Kuala",
             "protocols": [
                 "https://repo.usk.ac.id/ubuntu/",
@@ -3357,7 +3372,7 @@
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
             "mirror_name": "Universitas Surabaya",
             "protocols": [
                 "http://suro.ubaya.ac.id/ubuntu/",
@@ -3372,7 +3387,7 @@
         },
         {
             "country": "Indonesia",
-            "country_speed": "114 Gbps",
+            "country_speed": "115 Gbps",
             "mirror_name": "Universitas Pasundan Bandung",
             "protocols": [
                 "http://ubuntu.repo.unpas.ac.id/ubuntu/"
@@ -3381,7 +3396,7 @@
                 "ubuntu.repo.unpas.ac.id"
             ],
             "mirror_speed": "2 Mbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Iran, Islamic Republic of",
@@ -3485,7 +3500,7 @@
                 "mirror.famaserver.com"
             ],
             "mirror_speed": "20 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Iran, Islamic Republic of",
@@ -3553,7 +3568,7 @@
                 "mirror.faraso.org"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Iran, Islamic Republic of",
@@ -3567,7 +3582,7 @@
                 "mirrors.ubuntu.dimit.cloud"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Iran, Islamic Republic of",
@@ -3607,7 +3622,7 @@
                 "mirror.il-ha.kamatera.com"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Israel",
@@ -3686,7 +3701,7 @@
                 "rep-ubuntu-il.upress.io"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Italy",
@@ -3743,7 +3758,7 @@
                 "giano.com.dist.unige.it"
             ],
             "mirror_speed": "10 Mbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Japan",
@@ -3804,7 +3819,7 @@
                 "mirror.kairun.jp"
             ],
             "mirror_speed": "20 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Japan",
@@ -3859,7 +3874,7 @@
                 "linux.yz.yamagata-u.ac.jp"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Japan",
@@ -3901,7 +3916,7 @@
                 "mirrors.krnk.org"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Japan",
@@ -3960,7 +3975,7 @@
                 "mirror.hoster.kz"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Kazakhstan",
@@ -4003,7 +4018,7 @@
                 "linux.limefiber.ke"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Kenya",
@@ -4104,8 +4119,8 @@
                 "rsync://dsync.krfoss.org/ubuntu/"
             ],
             "hostnames": [
-                "mirror.krfoss.org",
-                "dsync.krfoss.org"
+                "dsync.krfoss.org",
+                "mirror.krfoss.org"
             ],
             "mirror_speed": "10 Gbps",
             "status": "Up to date"
@@ -4138,7 +4153,7 @@
                 "mirror5.krfoss.org"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Korea, Republic of",
@@ -4166,7 +4181,7 @@
                 "mirrors.krfoss.org"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Korea, Republic of",
@@ -4192,8 +4207,8 @@
                 "rsync://rsync.yuki.net.uk/ubuntu/"
             ],
             "hostnames": [
-                "rsync.yuki.net.uk",
-                "mirror.yuki.net.uk"
+                "mirror.yuki.net.uk",
+                "rsync.yuki.net.uk"
             ],
             "mirror_speed": "10 Gbps",
             "status": "Up to date"
@@ -4208,8 +4223,8 @@
                 "rsync://rsync.yuki.net.uk/ubuntu-ports/"
             ],
             "hostnames": [
-                "rsync.yuki.net.uk",
-                "mirror.yuki.net.uk"
+                "mirror.yuki.net.uk",
+                "rsync.yuki.net.uk"
             ],
             "mirror_speed": "10 Gbps",
             "status": "Up to date"
@@ -4238,11 +4253,11 @@
                 "rsync://rsync.mirror.zzunipark.com/ubuntu/"
             ],
             "hostnames": [
-                "mirror.zzunipark.com",
-                "rsync.mirror.zzunipark.com"
+                "rsync.mirror.zzunipark.com",
+                "mirror.zzunipark.com"
             ],
             "mirror_speed": "2 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Korea, Republic of",
@@ -4254,8 +4269,8 @@
                 "rsync://rsync.mirror.zzunipark.com/ubuntu-ports/"
             ],
             "hostnames": [
-                "mirror.zzunipark.com",
-                "rsync.mirror.zzunipark.com"
+                "rsync.mirror.zzunipark.com",
+                "mirror.zzunipark.com"
             ],
             "mirror_speed": "2 Gbps",
             "status": "Up to date"
@@ -4329,7 +4344,7 @@
                 "mir.linux.kg"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Latvia",
@@ -4414,7 +4429,7 @@
                 "mirror.vpsnet.com"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Lithuania",
@@ -4442,7 +4457,7 @@
                 "ubuntu.mirror.vu.lt"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Lithuania",
@@ -4469,8 +4484,8 @@
                 "rsync://mirror.root.lu/Ubuntu/ubuntu/"
             ],
             "hostnames": [
-                "ubuntu.mirror.root.lu",
-                "mirror.root.lu"
+                "mirror.root.lu",
+                "ubuntu.mirror.root.lu"
             ],
             "mirror_speed": "1 Gbps",
             "status": "Up to date"
@@ -4558,7 +4573,7 @@
                 "ubuntu.mirror.thegigabit.com"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Malaysia",
@@ -4729,7 +4744,7 @@
                 "mirror.bgp.rodeo"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Netherlands",
@@ -4820,7 +4835,7 @@
                 "mirror.rtin.bz"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Netherlands",
@@ -4847,7 +4862,7 @@
                 "mirror.vpgrp.io"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Netherlands",
@@ -4878,7 +4893,7 @@
                 "mirrors.xtom.nl"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Netherlands",
@@ -4906,7 +4921,7 @@
                 "ubuntu.mirror.intermax.nl"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Netherlands",
@@ -5075,7 +5090,7 @@
                 "ubuntu.lagoon.nc"
             ],
             "mirror_speed": "4 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "New Caledonia",
@@ -5086,11 +5101,11 @@
                 "rsync://rsync.ubuntu.nautile.nc/ubuntu/"
             ],
             "hostnames": [
-                "archive.ubuntu.nautile.nc",
-                "rsync.ubuntu.nautile.nc"
+                "rsync.ubuntu.nautile.nc",
+                "archive.ubuntu.nautile.nc"
             ],
             "mirror_speed": "2 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "New Zealand",
@@ -5179,7 +5194,7 @@
                 "ubuntu.hi.no"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Norway",
@@ -5194,7 +5209,7 @@
                 "ftp.uninett.no"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Norway",
@@ -5209,7 +5224,7 @@
                 "ubuntu.uib.no"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Philippines",
@@ -5251,8 +5266,8 @@
                 "rsync://rsync.icm.edu.pl/pub/Linux/ubuntu/"
             ],
             "hostnames": [
-                "rsync.icm.edu.pl",
-                "ftp.icm.edu.pl"
+                "ftp.icm.edu.pl",
+                "rsync.icm.edu.pl"
             ],
             "mirror_speed": "10 Gbps",
             "status": "Up to date"
@@ -5355,7 +5370,7 @@
                 "archive.ubuntumirror.dei.uc.pt"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Portugal",
@@ -5369,7 +5384,7 @@
                 "ftp.dei.uc.pt"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Portugal",
@@ -5384,7 +5399,7 @@
                 "ftp.rnl.tecnico.ulisboa.pt"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Portugal",
@@ -5414,7 +5429,7 @@
                 "mirrors.webhs.pt"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Puerto Rico",
@@ -5457,7 +5472,7 @@
                 "mirror.efect.ro"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Romania",
@@ -5592,7 +5607,7 @@
                 "ubuntu.mirror.linux.ro"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Russian Federation",
@@ -5638,7 +5653,7 @@
                 "mirror.sprinthost.ru"
             ],
             "mirror_speed": "20 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Russian Federation",
@@ -5754,7 +5769,7 @@
                 "mirror.maeen.sa"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Serbia",
@@ -5838,7 +5853,7 @@
                 "mirror.sg"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Singapore",
@@ -5936,7 +5951,7 @@
                 "ftp.energotel.sk"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Slovakia",
@@ -5965,7 +5980,7 @@
                 "tux.rainside.sk"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Slovenia",
@@ -5992,7 +6007,7 @@
                 "mirror.hostafrica.co.za"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "South Africa",
@@ -6062,7 +6077,7 @@
                 "ubuntu.cica.es"
             ],
             "mirror_speed": "2 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Spain",
@@ -6179,7 +6194,7 @@
                 "mirror.zyner.org"
             ],
             "mirror_speed": "20 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Sweden",
@@ -6239,7 +6254,7 @@
                 "mirror.improve.nordlo.cloud"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Sweden",
@@ -6373,7 +6388,7 @@
                 "ubuntu.ethz.ch"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Switzerland",
@@ -6474,7 +6489,7 @@
                 "ubuntu.ccns.ncku.edu.tw"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Taiwan",
@@ -6634,7 +6649,7 @@
                 "mirror1.totbb.net"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Thailand",
@@ -6691,7 +6706,7 @@
         },
         {
             "country": "Turkey",
-            "country_speed": "123 Gbps",
+            "country_speed": "122 Gbps",
             "mirror_name": "Ekiphost.com",
             "protocols": [
                 "https://mirror.ekiphost.com/ubuntu/",
@@ -6705,7 +6720,7 @@
         },
         {
             "country": "Turkey",
-            "country_speed": "123 Gbps",
+            "country_speed": "122 Gbps",
             "mirror_name": "NETLEN",
             "protocols": [
                 "https://mirror.netlen.com.tr/ubuntu/",
@@ -6716,11 +6731,11 @@
                 "mirror.netlen.com.tr"
             ],
             "mirror_speed": "20 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "Turkey",
-            "country_speed": "123 Gbps",
+            "country_speed": "122 Gbps",
             "mirror_name": "PremierDC Veri Merkezi A.S",
             "protocols": [
                 "https://mirror.premierdc.com.tr/ubuntu/",
@@ -6734,7 +6749,7 @@
         },
         {
             "country": "Turkey",
-            "country_speed": "123 Gbps",
+            "country_speed": "122 Gbps",
             "mirror_name": "Linux Kullanicilari Dernegi",
             "protocols": [
                 "https://ftp.linux.org.tr/ubuntu/",
@@ -6749,7 +6764,7 @@
         },
         {
             "country": "Turkey",
-            "country_speed": "123 Gbps",
+            "country_speed": "122 Gbps",
             "mirror_name": "ALASTYR",
             "protocols": [
                 "https://mirror.alastyr.com/ubuntu/ubuntu-archive/",
@@ -6764,7 +6779,7 @@
         },
         {
             "country": "Turkey",
-            "country_speed": "123 Gbps",
+            "country_speed": "122 Gbps",
             "mirror_name": "Domainhizmetleri.com",
             "protocols": [
                 "https://mirror.domainhizmetleri.com/ubuntu/",
@@ -6778,7 +6793,7 @@
         },
         {
             "country": "Turkey",
-            "country_speed": "123 Gbps",
+            "country_speed": "122 Gbps",
             "mirror_name": "ixirhost.com",
             "protocols": [
                 "https://mirror.ixirhost.com/ubuntu/",
@@ -6792,7 +6807,7 @@
         },
         {
             "country": "Turkey",
-            "country_speed": "123 Gbps",
+            "country_speed": "122 Gbps",
             "mirror_name": "Verinomi",
             "protocols": [
                 "https://mirror.verinomi.com/ubuntu/ubuntu-archive/",
@@ -6807,7 +6822,7 @@
         },
         {
             "country": "Turkey",
-            "country_speed": "123 Gbps",
+            "country_speed": "122 Gbps",
             "mirror_name": "UPCELL ANKARA DATACENTER",
             "protocols": [
                 "https://mirror.veritescil.com.tr/ubuntu/",
@@ -6822,21 +6837,7 @@
         },
         {
             "country": "Turkey",
-            "country_speed": "123 Gbps",
-            "mirror_name": "G\u00fczel Hosting",
-            "protocols": [
-                "https://kozyatagi.mirror.guzel.net.tr/ubuntu/",
-                "http://kozyatagi.mirror.guzel.net.tr/ubuntu/"
-            ],
-            "hostnames": [
-                "kozyatagi.mirror.guzel.net.tr"
-            ],
-            "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
-        },
-        {
-            "country": "Turkey",
-            "country_speed": "123 Gbps",
+            "country_speed": "122 Gbps",
             "mirror_name": "KAPTEYAN",
             "protocols": [
                 "http://mirror.kapteyan.com.tr/ubuntu/",
@@ -6846,11 +6847,11 @@
                 "mirror.kapteyan.com.tr"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Turkey",
-            "country_speed": "123 Gbps",
+            "country_speed": "122 Gbps",
             "mirror_name": "Rabisu",
             "protocols": [
                 "https://mirror.rabisu.com/ubuntu/ubuntu-archive/",
@@ -6873,7 +6874,7 @@
                 "mirror.renu.ac.ug"
             ],
             "mirror_speed": "100 Mbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "Ukraine",
@@ -6979,7 +6980,7 @@
                 "a.mirror.uk.isp.sky"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "United Kingdom",
@@ -7007,7 +7008,7 @@
                 "downloads.exascale.co.uk"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "United Kingdom",
@@ -7091,8 +7092,8 @@
             ],
             "hostnames": [
                 "www.mirrorservice.org",
-                "rsync.mirrorservice.org",
-                "ftp.mirrorservice.org"
+                "ftp.mirrorservice.org",
+                "rsync.mirrorservice.org"
             ],
             "mirror_speed": "10 Gbps",
             "status": "Up to date"
@@ -7166,7 +7167,7 @@
                 "mirror.marcusn.net"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "United Kingdom",
@@ -7193,7 +7194,7 @@
                 "mirror.ox.ac.uk"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "United Kingdom",
@@ -7253,7 +7254,7 @@
                 "mirrors.melbourne.co.uk"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "United Kingdom",
@@ -7329,7 +7330,7 @@
                 "mirror.tzulo.com"
             ],
             "mirror_speed": "50 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "United States",
@@ -7344,7 +7345,7 @@
                 "mirrors.iu13.net"
             ],
             "mirror_speed": "50 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "United States",
@@ -7401,7 +7402,7 @@
                 "mirror.rnet.missouri.edu"
             ],
             "mirror_speed": "20 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "United States",
@@ -7416,7 +7417,7 @@
                 "mirror.shomepower.com"
             ],
             "mirror_speed": "20 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "United States",
@@ -7487,7 +7488,7 @@
                 "la.mirrors.clouvider.net"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "United States",
@@ -7585,7 +7586,7 @@
                 "mirror.latigo.net"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "United States",
@@ -7717,7 +7718,7 @@
                 "mirrors.egr.msu.edu"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "United States",
@@ -7759,7 +7760,7 @@
                 "mirrors.usinternet.com"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "United States",
@@ -7774,7 +7775,7 @@
                 "mirrors.xtom.com"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "United States",
@@ -7818,7 +7819,7 @@
                 "ubuntu.cs.utah.edu"
             ],
             "mirror_speed": "10 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "United States",
@@ -7900,7 +7901,7 @@
                 "mirrors.cmich.edu"
             ],
             "mirror_speed": "2 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "United States",
@@ -7958,7 +7959,7 @@
                 "ftp.usf.edu"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "United States",
@@ -8130,7 +8131,7 @@
                 "mirror.uoregon.edu"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "United States",
@@ -8143,7 +8144,7 @@
                 "mirror.us-midwest-1.nexcess.net"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "United States",
@@ -8169,7 +8170,7 @@
                 "mirror.us-sc.kamatera.com"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "United States",
@@ -8182,7 +8183,7 @@
                 "mirror.us-tx.kamatera.com"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "United States",
@@ -8264,7 +8265,7 @@
                 "mirrors.lug.mtu.edu"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "United States",
@@ -8277,7 +8278,7 @@
                 "mirrors.maine.edu"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "United States",
@@ -8291,7 +8292,7 @@
                 "mirrors.mit.edu"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Up to date"
+            "status": "Last update unknown"
         },
         {
             "country": "United States",
@@ -8321,7 +8322,7 @@
                 "mirrors.ocf.berkeley.edu"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "United States",
@@ -8392,7 +8393,7 @@
                 "pubmirrors.dal.corespace.com"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "United States",
@@ -8431,12 +8432,12 @@
                 "rsync://rsync.gtlib.gatech.edu/ubuntu/"
             ],
             "hostnames": [
-                "ftp.gtlib.gatech.edu",
                 "rsync.gtlib.gatech.edu",
-                "www.gtlib.gatech.edu"
+                "www.gtlib.gatech.edu",
+                "ftp.gtlib.gatech.edu"
             ],
             "mirror_speed": "1 Gbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "United States",
@@ -8477,7 +8478,7 @@
                 "mirror.d.umn.edu"
             ],
             "mirror_speed": "100 Mbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         },
         {
             "country": "United States",
@@ -8724,9 +8725,9 @@
                 "mirrors.nhanhoa.com"
             ],
             "mirror_speed": "100 Mbps",
-            "status": "Last update unknown"
+            "status": "Up to date"
         }
     ],
     "count": 607,
-    "last_updated": "2026-12-30T04:19:21.854452+00:00"
+    "last_updated": "2026-12-31T04:30:09.230674+00:00"
 }
