@@ -138,8 +138,8 @@
                 "rsync://mirror.digitalpacific.com.au/ubuntu/releases/"
             ],
             "hostnames": [
-                "mirror.digitalpacific.com.au",
-                "ubuntu.mirror.digitalpacific.com.au"
+                "ubuntu.mirror.digitalpacific.com.au",
+                "mirror.digitalpacific.com.au"
             ],
             "mirror_speed": "10 Gbps",
             "status": "N/A"
@@ -476,9 +476,9 @@
                 "rsync://rsync.las.ic.unicamp.br/ubuntu-releases/"
             ],
             "hostnames": [
-                "rsync.las.ic.unicamp.br",
                 "www.las.ic.unicamp.br",
-                "ftp.las.ic.unicamp.br"
+                "ftp.las.ic.unicamp.br",
+                "rsync.las.ic.unicamp.br"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -627,8 +627,8 @@
                 "rsync://muug.ca/ubuntu-releases/"
             ],
             "hostnames": [
-                "ftp.muug.ca",
-                "muug.ca"
+                "muug.ca",
+                "ftp.muug.ca"
             ],
             "mirror_speed": "10 Gbps",
             "status": "N/A"
@@ -1300,9 +1300,9 @@
                 "rsync://rsync.nic.funet.fi/ftp/pub/mirrors/releases.ubuntu.com/"
             ],
             "hostnames": [
-                "www.nic.funet.fi",
+                "rsync.nic.funet.fi",
                 "ftp.funet.fi",
-                "rsync.nic.funet.fi"
+                "www.nic.funet.fi"
             ],
             "mirror_speed": "20 Gbps",
             "status": "N/A"
@@ -1452,8 +1452,8 @@
                 "rsync://ftp.lip6.fr/Ubuntu/releases/"
             ],
             "hostnames": [
-                "www-ftp.lip6.fr",
-                "ftp.lip6.fr"
+                "ftp.lip6.fr",
+                "www-ftp.lip6.fr"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -1762,8 +1762,8 @@
                 "rsync://rsync.uni-bayreuth.de/ubuntu-releases/"
             ],
             "hostnames": [
-                "rsync.uni-bayreuth.de",
-                "ftp.uni-bayreuth.de"
+                "ftp.uni-bayreuth.de",
+                "rsync.uni-bayreuth.de"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -2857,9 +2857,9 @@
                 "rsync://rsync.textcord.xyz/ubuntu-releases/"
             ],
             "hostnames": [
+                "mirror.textcord.xyz",
                 "rsync.textcord.xyz",
-                "ftp.textcord.xyz",
-                "mirror.textcord.xyz"
+                "ftp.textcord.xyz"
             ],
             "mirror_speed": "2 Gbps",
             "status": "N/A"
@@ -3066,8 +3066,8 @@
                 "rsync://mirror.root.lu/Ubuntu/ubuntu-releases/"
             ],
             "hostnames": [
-                "mirror.root.lu",
-                "ubuntu.mirror.root.lu"
+                "ubuntu.mirror.root.lu",
+                "mirror.root.lu"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
@@ -3841,8 +3841,8 @@
             ],
             "hostnames": [
                 "ubuntu.mirrors.linux.ro",
-                "ftp.linux.ro",
-                "ubuntu.mirror.linux.ro"
+                "ubuntu.mirror.linux.ro",
+                "ftp.linux.ro"
             ],
             "mirror_speed": "4 Gbps",
             "status": "N/A"
@@ -4585,7 +4585,7 @@
         },
         {
             "country": "Taiwan",
-            "country_speed": "87 Gbps",
+            "country_speed": "91 Gbps",
             "mirror_name": "Taiwan Digital Streaming Co.",
             "protocols": [
                 "https://mirror.twds.com.tw/ubuntu-releases/",
@@ -4600,7 +4600,7 @@
         },
         {
             "country": "Taiwan",
-            "country_speed": "87 Gbps",
+            "country_speed": "91 Gbps",
             "mirror_name": "NCHC, Taiwan",
             "protocols": [
                 "https://free.nchc.org.tw/ubuntu-cd/",
@@ -4615,7 +4615,7 @@
         },
         {
             "country": "Taiwan",
-            "country_speed": "87 Gbps",
+            "country_speed": "91 Gbps",
             "mirror_name": "NCKU CCNS",
             "protocols": [
                 "https://ubuntu.ccns.ncku.edu.tw/ubuntu-cd/",
@@ -4630,7 +4630,7 @@
         },
         {
             "country": "Taiwan",
-            "country_speed": "87 Gbps",
+            "country_speed": "91 Gbps",
             "mirror_name": "Ubuntu-TW",
             "protocols": [
                 "https://ftp.ubuntu-tw.net/ubuntu-releases/",
@@ -4646,7 +4646,23 @@
         },
         {
             "country": "Taiwan",
-            "country_speed": "87 Gbps",
+            "country_speed": "91 Gbps",
+            "mirror_name": "OSSPlanet",
+            "protocols": [
+                "https://mirror.ossplanet.net/ubuntu-releases/",
+                "http://mirror.ossplanet.net/ubuntu-releases/",
+                "ftp://mirror.ossplanet.net/ubuntu-releases/",
+                "rsync://mirror.ossplanet.net/ubuntu-releases/"
+            ],
+            "hostnames": [
+                "mirror.ossplanet.net"
+            ],
+            "mirror_speed": "4 Gbps",
+            "status": "N/A"
+        },
+        {
+            "country": "Taiwan",
+            "country_speed": "91 Gbps",
             "mirror_name": "TaiChung City Education Network Center",
             "protocols": [
                 "https://ftp.tc.edu.tw/iso/Ubuntu/"
@@ -4659,7 +4675,7 @@
         },
         {
             "country": "Taiwan",
-            "country_speed": "87 Gbps",
+            "country_speed": "91 Gbps",
             "mirror_name": "TKU-TamKangUniversity",
             "protocols": [
                 "http://ftp.tku.edu.tw/ubuntu-releases/",
@@ -4673,7 +4689,7 @@
         },
         {
             "country": "Taiwan",
-            "country_speed": "87 Gbps",
+            "country_speed": "91 Gbps",
             "mirror_name": "NCTUCSCC",
             "protocols": [
                 "http://ubuntu.cs.nctu.edu.tw/ubuntu-release/",
@@ -5032,9 +5048,9 @@
                 "rsync://rsync.releases.ubuntu.com/ubuntu-releases/"
             ],
             "hostnames": [
-                "rsync.releases.ubuntu.com",
+                "ftp.releases.ubuntu.com",
                 "releases.ubuntu.com",
-                "ftp.releases.ubuntu.com"
+                "rsync.releases.ubuntu.com"
             ],
             "mirror_speed": "20 Gbps",
             "status": "N/A"
@@ -5164,8 +5180,8 @@
                 "rsync://rsync.mirrorservice.org/releases.ubuntu.com/"
             ],
             "hostnames": [
-                "ftp.mirrorservice.org",
                 "www.mirrorservice.org",
+                "ftp.mirrorservice.org",
                 "rsync.mirrorservice.org"
             ],
             "mirror_speed": "10 Gbps",
@@ -5302,7 +5318,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "RackGenius",
             "protocols": [
                 "https://dtw-mirror.rackgenius.com/ubuntu-releases/",
@@ -5318,7 +5334,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Pilot Fiber",
             "protocols": [
                 "https://mirror.pilotfiber.com/ubuntu-iso/",
@@ -5332,7 +5348,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Lancaster-Lebanon IU13",
             "protocols": [
                 "https://mirrors.iu13.net/ubuntu-releases/",
@@ -5347,7 +5363,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://cofractal-sea.mm.fcix.net/ubuntu-releases/",
@@ -5362,7 +5378,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Princeton Mathematics",
             "protocols": [
                 "https://mirror.math.princeton.edu/pub/ubuntu-iso/",
@@ -5377,7 +5393,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Mirror.shomepower.com-release",
             "protocols": [
                 "https://mirror.shomepower.com/ubuntu-releases/",
@@ -5392,7 +5408,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://southfront.mm.fcix.net/ubuntu-releases/",
@@ -5407,7 +5423,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://cfhcable.mm.fcix.net/ubuntu-releases/",
@@ -5422,7 +5438,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://coresite-atl.mm.fcix.net/ubuntu-releases/",
@@ -5437,7 +5453,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://fdix-ind.mm.fcix.net/ubuntu-releases/",
@@ -5452,7 +5468,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://forksystems.mm.fcix.net/ubuntu-releases/",
@@ -5467,7 +5483,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://insect.mm.fcix.net/ubuntu-releases/",
@@ -5482,7 +5498,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Constant.com",
             "protocols": [
                 "https://isos.ubuntu.mirror.constant.com/",
@@ -5496,7 +5512,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://ix-denver.mm.fcix.net/ubuntu-releases/",
@@ -5511,7 +5527,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "University of Arizona",
             "protocols": [
                 "https://mirror.arizona.edu/ubuntu-releases/",
@@ -5526,7 +5542,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Old Dominion University",
             "protocols": [
                 "https://mirror.cs.odu.edu/ubuntu-releases/",
@@ -5540,7 +5556,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://mirror.fcix.net/ubuntu-releases/",
@@ -5554,21 +5570,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
-            "mirror_name": "Hoobly Classifieds",
-            "protocols": [
-                "https://ubuntu.mirrors.hoobly.com/",
-                "http://ubuntu.mirrors.hoobly.com/"
-            ],
-            "hostnames": [
-                "ubuntu.mirrors.hoobly.com"
-            ],
-            "mirror_speed": "10 Gbps",
-            "status": "N/A"
-        },
-        {
-            "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Limestone Networks",
             "protocols": [
                 "https://mirror.lstn.net/ubuntu-releases/",
@@ -5583,7 +5585,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "N5 Tech",
             "protocols": [
                 "http://mirror.n5tech.com/ubuntu-releases/"
@@ -5596,7 +5598,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Pacific NorthWest National Lab",
             "protocols": [
                 "https://mirror.pnl.gov/releases/",
@@ -5611,7 +5613,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Techrich",
             "protocols": [
                 "https://mirror.techrich.hk/ubuntu/",
@@ -5625,7 +5627,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "University of Maryland",
             "protocols": [
                 "https://mirror.umd.edu/ubuntu-iso/",
@@ -5640,7 +5642,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "LeaseWeb USA, Inc",
             "protocols": [
                 "https://mirror.us.leaseweb.net/ubuntu-releases/",
@@ -5656,7 +5658,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "NetmanageIT",
             "protocols": [
                 "https://mirrors.netmanageit.com/ubuntu-releases/"
@@ -5669,7 +5671,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Rochester Institute of Technology",
             "protocols": [
                 "https://mirrors.rit.edu/ubuntu-releases/",
@@ -5684,7 +5686,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "US Internet",
             "protocols": [
                 "http://mirrors.usinternet.com/ubuntu/releases/",
@@ -5698,7 +5700,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "xTom",
             "protocols": [
                 "https://mirrors.xtom.com/ubuntu-releases/",
@@ -5713,7 +5715,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://nnenix.mm.fcix.net/ubuntu-releases/",
@@ -5728,7 +5730,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://nocix.mm.fcix.net/ubuntu-releases/",
@@ -5743,7 +5745,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://opencolo.mm.fcix.net/ubuntu-releases/",
@@ -5758,7 +5760,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "University of Utah",
             "protocols": [
                 "http://ubuntu.cs.utah.edu/releases/",
@@ -5773,7 +5775,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://solidrock.mm.fcix.net/ubuntu-releases/",
@@ -5788,7 +5790,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Shasta County Office of Education",
             "protocols": [
                 "https://ubuntu-releases.mirror.shastacoe.net/ubuntu-releases/",
@@ -5803,7 +5805,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Shasta County Office of Education",
             "protocols": [
                 "https://ubuntu.mirror.shastacoe.net/ubuntu-releases/",
@@ -5818,7 +5820,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "OSU Open Source Lab",
             "protocols": [
                 "https://ubuntu.osuosl.org/releases/",
@@ -5834,7 +5836,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://volico.mm.fcix.net/ubuntu-releases/",
@@ -5849,7 +5851,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "GigeNET",
             "protocols": [
                 "https://mirrors.gigenet.com/ubuntucd/",
@@ -5863,7 +5865,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "RustyTel",
             "protocols": [
                 "http://mirror.rustytel.net/ubuntu-releases/"
@@ -5876,7 +5878,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://abqix.mm.fcix.net/ubuntu-releases/",
@@ -5891,7 +5893,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "FCIX/CodingFlyBoy MicroMirror",
             "protocols": [
                 "https://codingflyboy.mm.fcix.net/ubuntu-releases/",
@@ -5906,7 +5908,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://coresite.mm.fcix.net/ubuntu-releases/",
@@ -5921,7 +5923,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://irltoolkit.mm.fcix.net/ubuntu-releases/",
@@ -5936,7 +5938,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://lolhost.mm.fcix.net/ubuntu-releases/",
@@ -5951,7 +5953,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Michigan Tech Linux Users' Group",
             "protocols": [
                 "http://lug.mtu.edu/ubuntu-iso/",
@@ -5966,7 +5968,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Clarkson University",
             "protocols": [
                 "https://mirror.clarkson.edu/ubuntu-releases/",
@@ -5981,7 +5983,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Cogent Communications",
             "protocols": [
                 "http://mirror.cogentco.com/pub/linux/ubuntu-releases/",
@@ -5995,7 +5997,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "James Madison University Department of Computer Science",
             "protocols": [
                 "https://mirror.cs.jmu.edu/pub/ubuntu-iso/",
@@ -6009,7 +6011,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Freakinbananas",
             "protocols": [
                 "http://mirror.freakinbananas.xyz/releases/",
@@ -6023,7 +6025,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "MetroCast Cablevision",
             "protocols": [
                 "http://mirror.metrocast.net/ubuntu-releases/"
@@ -6036,7 +6038,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "MrJester",
             "protocols": [
                 "https://mirror.mrjester.net/ubuntu/release/",
@@ -6050,7 +6052,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Nexcess",
             "protocols": [
                 "https://mirror.nexcess.net/ubuntu-releases/",
@@ -6065,7 +6067,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Spicer Networks",
             "protocols": [
                 "https://mirror.spicernetworks.net/ubuntu-releases/",
@@ -6079,7 +6081,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Steadfast Networks",
             "protocols": [
                 "https://mirror.steadfastnet.com/ubuntu-releases/",
@@ -6094,7 +6096,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Team Cymru",
             "protocols": [
                 "http://mirror.team-cymru.com/ubuntu-releases/",
@@ -6109,7 +6111,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "University of Oregon",
             "protocols": [
                 "http://mirror.uoregon.edu/ubuntu-releases/",
@@ -6123,7 +6125,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Kamatera Inc.",
             "protocols": [
                 "http://mirror.us-ny2.kamatera.com/ubuntu-releases/"
@@ -6136,7 +6138,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Kamatera Inc.",
             "protocols": [
                 "http://mirror.us-sc.kamatera.com/ubuntu-releases/"
@@ -6149,7 +6151,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Kamatera Inc.",
             "protocols": [
                 "http://mirror.us-tx.kamatera.com/ubuntu-releases/"
@@ -6162,7 +6164,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Wayne State University",
             "protocols": [
                 "https://mirror.wayne.edu/ubuntu/releases/",
@@ -6177,7 +6179,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Webbservers",
             "protocols": [
                 "https://mirror.webbservers.com/ubuntu-releases/",
@@ -6191,7 +6193,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Bay Mills Community College",
             "protocols": [
                 "https://mirrors.bmcc.edu/ubuntu-isos/"
@@ -6204,7 +6206,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Portland State University",
             "protocols": [
                 "https://mirrors.cat.pdx.edu/ubuntu-releases/",
@@ -6219,7 +6221,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "GigeNET",
             "protocols": [
                 "https://mirrors.gigenet.com/ubuntu-releases/",
@@ -6233,7 +6235,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "MTU Linux Users Group",
             "protocols": [
                 "https://mirrors.lug.mtu.edu/ubuntu-releases/",
@@ -6249,7 +6251,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "MIT SIPB",
             "protocols": [
                 "https://mirrors.mit.edu/ubuntu-releases/",
@@ -6264,7 +6266,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Open Computing Facility at UC Berkeley",
             "protocols": [
                 "https://mirrors.ocf.berkeley.edu/ubuntu-releases/",
@@ -6280,7 +6282,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Sarakas",
             "protocols": [
                 "https://mirrors.sarak.as/ubuntu-releases/",
@@ -6295,7 +6297,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Snowcloud Services",
             "protocols": [
                 "https://mirrors.tscak.com/ubuntu-releases/",
@@ -6309,7 +6311,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Washington State University",
             "protocols": [
                 "https://mirrors.vcea.wsu.edu/ubuntu-releases/",
@@ -6323,7 +6325,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Xmission",
             "protocols": [
                 "https://mirrors.xmission.com/ubuntu-cd/",
@@ -6338,7 +6340,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://nullroute.mm.fcix.net/ubuntu-releases/",
@@ -6353,7 +6355,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://ohioix.mm.fcix.net/ubuntu-releases/",
@@ -6368,7 +6370,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://paducahix.mm.fcix.net/ubuntu-releases/",
@@ -6383,7 +6385,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://ryamer.mm.fcix.net/ubuntu-releases/",
@@ -6398,7 +6400,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Conflux Technologies LLC",
             "protocols": [
                 "http://ubuntu-releases.confluxtech.com/releases/",
@@ -6412,7 +6414,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "pair Networks",
             "protocols": [
                 "http://ubuntu.mirrors.pair.com/releases/",
@@ -6426,7 +6428,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Fremont Cabal Internet Exchange",
             "protocols": [
                 "https://veronanetworks.mm.fcix.net/ubuntu-releases/",
@@ -6441,7 +6443,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Georgia Tech. Software Library",
             "protocols": [
                 "http://www.gtlib.gatech.edu/pub/ubuntu-releases/",
@@ -6449,16 +6451,16 @@
                 "rsync://rsync.gtlib.gatech.edu/ubuntu-releases/"
             ],
             "hostnames": [
-                "www.gtlib.gatech.edu",
                 "rsync.gtlib.gatech.edu",
-                "ftp.gtlib.gatech.edu"
+                "ftp.gtlib.gatech.edu",
+                "www.gtlib.gatech.edu"
             ],
             "mirror_speed": "1 Gbps",
             "status": "N/A"
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Michigan Tech Linux Users Group",
             "protocols": [
                 "http://lug.mtu.edu/ubuntu-releases/",
@@ -6473,7 +6475,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "Ftp.ussg.iu.edu",
             "protocols": [
                 "https://ftp.ussg.iu.edu/linux/ubuntu-releases/",
@@ -6487,7 +6489,7 @@
         },
         {
             "country": "United States",
-            "country_speed": "626 Gbps",
+            "country_speed": "616 Gbps",
             "mirror_name": "CERIAS, Purdue University",
             "protocols": [
                 "http://osmirrors.cerias.purdue.edu/pub/ubuntu-releases/",
@@ -6624,5 +6626,5 @@
         }
     ],
     "count": 453,
-    "last_updated": "2027-01-01T04:46:37.366507+00:00"
+    "last_updated": "2027-01-02T04:13:49.555398+00:00"
 }
